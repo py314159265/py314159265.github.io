@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:58:41Z",
+ "updated": "2026-11-28T19:03:20Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -41,7 +41,7 @@
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
    "slug": "falcon-9-block-5-ussf-380",
    "name": "Falcon 9 Block 5 | USSF-380",
-   "net": "2026-11-29T04:39:03Z",
+   "net": "2026-11-29T06:26:45Z",
    "net_precision": "SEC",
    "window_start": "2026-11-29T04:39:00Z",
    "window_end": "2026-11-29T08:39:00Z",
@@ -134,16 +134,16 @@
      "live": false
     },
     {
-     "url": "https://x.com/i/broadcasts/2gqOaJVRyzQolq",
-     "title": "NG-25 Mission",
-     "publisher": "X",
-     "type": "Official Webcast",
+     "url": "https://www.youtube.com/watch?v=qroRtpNHVFU",
+     "title": "Watch Live: SpaceX Falcon 9 rocket launches Cygnus space station cargo ship from Cape Canaveral",
+     "publisher": "Spaceflight Now",
+     "type": "Unofficial Webcast",
      "live": false
     },
     {
-     "url": "https://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-launch/",
-     "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Launch",
-     "publisher": "NASA",
+     "url": "https://x.com/i/broadcasts/2gqOaJVRyzQolq",
+     "title": "NG-25 Mission",
+     "publisher": "X",
      "type": "Official Webcast",
      "live": false
     }
