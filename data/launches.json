@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:54:28Z",
+ "updated": "2026-11-29T01:24:17Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -41,7 +41,7 @@
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
    "slug": "falcon-9-block-5-ussf-380",
    "name": "Falcon 9 Block 5 | USSF-380",
-   "net": "2026-11-29T06:26:45Z",
+   "net": "2026-11-29T08:26:35Z",
    "net_precision": "SEC",
    "window_start": "2026-11-29T04:39:00Z",
    "window_end": "2026-11-29T08:39:00Z",
