@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:11:49Z",
+ "updated": "2026-11-29T14:57:33Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -32,21 +32,21 @@
     "location": "Cape Canaveral SFS, FL, USA",
     "country": "United States of America"
    },
-   "webcast_live": false,
+   "webcast_live": true,
    "webcasts": [
     {
      "url": "https://www.youtube.com/watch?v=wp27QzrSj1s",
      "title": "SpaceX Launches Falcon 9 with CRS Cygnus NG-25",
      "publisher": "NASASpaceflight",
      "type": "Unofficial Webcast",
-     "live": false
+     "live": true
     },
     {
      "url": "https://www.youtube.com/watch?v=qroRtpNHVFU",
      "title": "Watch Live: SpaceX Falcon 9 rocket launches Cygnus space station cargo ship from Cape Canaveral",
      "publisher": "Spaceflight Now",
      "type": "Unofficial Webcast",
-     "live": false
+     "live": true
     },
     {
      "url": "https://x.com/i/broadcasts/2gqOaJVRyzQolq",
