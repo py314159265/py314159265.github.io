@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:14:26Z",
+ "updated": "2026-11-30T19:18:11Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -148,6 +148,41 @@
     }
    ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "image_credit": "SpaceX"
+  },
+  {
+   "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+   "slug": "falcon-9-block-5-oneweb-21",
+   "name": "Falcon 9 Block 5 | OneWeb 21",
+   "net": "2026-12-06T00:00:00Z",
+   "net_precision": "DAY",
+   "window_start": "2026-12-06T00:00:00Z",
+   "window_end": "2026-12-06T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "SpaceX",
+    "abbrev": "SpX"
+   },
+   "rocket": "Falcon 9 Block 5",
+   "mission": {
+    "name": "OneWeb 21",
+    "type": "Communications",
+    "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
+    "orbit": "Polar Orbit",
+    "orbit_abbrev": "PO"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
    "image_credit": "SpaceX"
   },
   {
@@ -323,111 +358,6 @@
    "webcast_live": false,
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
-   "image_credit": "SpaceX"
-  },
-  {
-   "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-   "slug": "falcon-9-block-5-oneweb-21",
-   "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "M",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "OneWeb 21",
-    "type": "Communications",
-    "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-    "orbit": "Polar Orbit",
-    "orbit_abbrev": "PO"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
-   "image_credit": "SpaceX"
-  },
-  {
-   "id": "71df1dd0-d658-4762-b0bc-0fca6886aea7",
-   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-d",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer D",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "M",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "SDA Tranche 2 Transport Layer D",
-    "type": "Government/Top Secret",
-    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-    "orbit": "Polar Orbit",
-    "orbit_abbrev": "PO"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Cape Canaveral SFS, FL, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "image_credit": "SpaceX"
-  },
-  {
-   "id": "71ed4649-8d71-42e8-8548-d42ffa2c5a6e",
-   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-e",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer E",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "M",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "SDA Tranche 2 Transport Layer E",
-    "type": "Government/Top Secret",
-    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-    "orbit": "Polar Orbit",
-    "orbit_abbrev": "PO"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "image_credit": "SpaceX"
   },
   {
@@ -761,41 +691,6 @@
    "image_credit": "SpaceX"
   },
   {
-   "id": "60f4ba6c-4201-4727-94aa-0015a5a0023f",
-   "slug": "spectrum-1-x-pelican-satellite",
-   "name": "Spectrum | 1 x Pelican satellite",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Q4",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "Isar Aerospace",
-    "abbrev": "ISAR"
-   },
-   "rocket": "Spectrum",
-   "mission": {
-    "name": "1 x Pelican satellite",
-    "type": "Earth Science",
-    "description": "Payload consists of a single Pelican high-resolution imaging satellite for Planet Labs Germany.",
-    "orbit": "Sun-Synchronous Orbit",
-    "orbit_abbrev": "SSO"
-   },
-   "pad": {
-    "name": "Orbital Launch Pad",
-    "location": "Andøya Spaceport",
-    "country": "Norway"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_thumbnail_20250321072643.jpeg",
-   "image_credit": "Isar Aerospace | Robin Brillert, Wingmen Media"
-  },
-  {
    "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
    "slug": "spectrum-at-astra-and-others-spectrum-flight-3",
    "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
@@ -819,41 +714,6 @@
     "description": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
     "orbit": "Sun-Synchronous Orbit",
     "orbit_abbrev": "SSO"
-   },
-   "pad": {
-    "name": "Orbital Launch Pad",
-    "location": "Andøya Spaceport",
-    "country": "Norway"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_thumbnail_20250321072643.jpeg",
-   "image_credit": "Isar Aerospace | Robin Brillert, Wingmen Media"
-  },
-  {
-   "id": "b48e32c5-3776-4684-a956-5ea4df032e90",
-   "slug": "spectrum-yndeo-3",
-   "name": "Spectrum | ΣYNDEO-3",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Q4",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "Isar Aerospace",
-    "abbrev": "ISAR"
-   },
-   "rocket": "Spectrum",
-   "mission": {
-    "name": "ΣYNDEO-3",
-    "type": "Technology",
-    "description": "ΣYNDEO-3 is a satellite built by Redwire Corporation for the European Union/European Space Agency (ESA)’s In-Orbit Demonstration and In-Orbit Validation Programme (IOD/IOV), which will carry 10 different technological demonstration payload from institutions of Spain, France, Germany, Italy, Luxembourg and the European Commission. The satellite is built on Redwire's Hammerhead spacecraft platform.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
    },
    "pad": {
     "name": "Orbital Launch Pad",
@@ -971,9 +831,9 @@
    "image_credit": null
   },
   {
-   "id": "0a07a23e-606a-4589-bf3e-c3e41bd4de51",
-   "slug": "falcon-9-block-5-sda-tranche-2-tracking-layer-a",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer A",
+   "id": "4c78e865-8f03-4f47-a081-b507da270d19",
+   "slug": "falcon-9-block-5-ussf-31",
+   "name": "Falcon 9 Block 5 | USSF-31",
    "net": "2026-12-31T00:00:00Z",
    "net_precision": "Y",
    "window_start": "2026-12-31T00:00:00Z",
@@ -989,11 +849,11 @@
    },
    "rocket": "Falcon 9 Block 5",
    "mission": {
-    "name": "SDA Tranche 2 Tracking Layer A",
+    "name": "USSF-31",
     "type": "Government/Top Secret",
-    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
-    "orbit": "Polar Orbit",
-    "orbit_abbrev": "PO"
+    "description": "Classified US Space Force carrying two payloads directly to geostationary orbit.",
+    "orbit": "Geostationary Orbit",
+    "orbit_abbrev": "Direct-GEO"
    },
    "pad": {
     "name": "Unknown Pad",
@@ -1006,9 +866,9 @@
    "image_credit": "SpaceX"
   },
   {
-   "id": "cb1762f0-90f4-4902-a5f6-655a7ade25bf",
-   "slug": "falcon-9-block-5-sda-tranche-2-tracking-layer-b",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer B",
+   "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
+   "slug": "gravity-2-demo-flight",
+   "name": "Gravity-2 | Demo Flight",
    "net": "2026-12-31T00:00:00Z",
    "net_precision": "Y",
    "window_start": "2026-12-31T00:00:00Z",
@@ -1019,31 +879,31 @@
     "abbrev": "TBD"
    },
    "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
+    "name": "Orienspace Technology",
+    "abbrev": "OrienSpace"
    },
-   "rocket": "Falcon 9 Block 5",
+   "rocket": "Gravity-2",
    "mission": {
-    "name": "SDA Tranche 2 Tracking Layer B",
-    "type": "Government/Top Secret",
-    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
-    "orbit": "Polar Orbit",
-    "orbit_abbrev": "PO"
+    "name": "Demo Flight",
+    "type": "Test Flight",
+    "description": "First test launch of OrienSpace’s Gravity-2 rocket.",
+    "orbit": "Unknown",
+    "orbit_abbrev": "N/A"
    },
    "pad": {
-    "name": "Unknown Pad",
-    "location": "Cape Canaveral SFS, FL, USA",
-    "country": "United States of America"
+    "name": "Unknown launch location",
+    "location": "Haiyang Oriental Spaceport",
+    "country": "China"
    },
    "webcast_live": false,
    "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "image_credit": "SpaceX"
+   "image": null,
+   "image_credit": null
   },
   {
-   "id": "c703fab3-2ce4-4cf1-861d-754da3f3ad42",
-   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-a",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer A",
+   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+   "slug": "haste-leidos-3",
+   "name": "HASTE | Leidos-3",
    "net": "2026-12-31T00:00:00Z",
    "net_precision": "Y",
    "window_start": "2026-12-31T00:00:00Z",
@@ -1054,26 +914,148 @@
     "abbrev": "TBD"
    },
    "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
+    "name": "Rocket Lab",
+    "abbrev": "RL"
    },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "SDA Tranche 2 Transport Layer A",
-    "type": "Government/Top Secret",
-    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-    "orbit": "Polar Orbit",
-    "orbit_abbrev": "PO"
-   },
+   "rocket": "Electron",
+   "mission": null,
    "pad": {
-    "name": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA",
+    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+    "location": "Wallops Flight Facility, Virginia, USA",
     "country": "United States of America"
    },
    "webcast_live": false,
    "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "image_credit": "SpaceX"
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+   "image_credit": null
+  },
+  {
+   "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
+   "slug": "haste-leidos-4",
+   "name": "HASTE | Leidos-4",
+   "net": "2026-12-31T00:00:00Z",
+   "net_precision": "Y",
+   "window_start": "2026-12-31T00:00:00Z",
+   "window_end": "2026-12-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "Rocket Lab",
+    "abbrev": "RL"
+   },
+   "rocket": "Electron",
+   "mission": null,
+   "pad": {
+    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+    "location": "Wallops Flight Facility, Virginia, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+   "image_credit": null
+  },
+  {
+   "id": "71489c66-8ecd-4610-9847-3620a543fd75",
+   "slug": "haste-leidos-5",
+   "name": "HASTE | Leidos-5",
+   "net": "2026-12-31T00:00:00Z",
+   "net_precision": "Y",
+   "window_start": "2026-12-31T00:00:00Z",
+   "window_end": "2026-12-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "Rocket Lab",
+    "abbrev": "RL"
+   },
+   "rocket": "Electron",
+   "mission": null,
+   "pad": {
+    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+    "location": "Wallops Flight Facility, Virginia, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+   "image_credit": null
+  },
+  {
+   "id": "84f8dd64-8146-45e1-b34c-7df662a59c65",
+   "slug": "hyperbola-3-demo-flight",
+   "name": "Hyperbola-3 | Demo Flight",
+   "net": "2026-12-31T00:00:00Z",
+   "net_precision": "Y",
+   "window_start": "2026-12-31T00:00:00Z",
+   "window_end": "2026-12-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "i-Space",
+    "abbrev": "i-Space"
+   },
+   "rocket": "Hyperbola-3",
+   "mission": {
+    "name": "Demo Flight",
+    "type": "Test Flight",
+    "description": "First test launch of i-Space’s Hyperbola-3 rocket.",
+    "orbit": "Unknown",
+    "orbit_abbrev": "N/A"
+   },
+   "pad": {
+    "name": "Commercial LC-2",
+    "location": "Wenchang Space Launch Site, People's Republic of China",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": null,
+   "image_credit": null
+  },
+  {
+   "id": "8d2a11e2-51e3-4841-a616-d41589373025",
+   "slug": "long-march-10a-demo-flight",
+   "name": "Long March 10A | Demo Flight",
+   "net": "2026-12-31T00:00:00Z",
+   "net_precision": "Y",
+   "window_start": "2026-12-31T00:00:00Z",
+   "window_end": "2026-12-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "China Aerospace Science and Technology Corporation",
+    "abbrev": "CASC"
+   },
+   "rocket": "Long March 10A",
+   "mission": {
+    "name": "Demo Flight",
+    "type": "Test Flight",
+    "description": "First test launch of CASC/CALT’s Long March 10A rocket. Payload is expected to be a prototype of the Low Earth Orbit mission version of the Mengzhou crew spacecraft.",
+    "orbit": "Unknown",
+    "orbit_abbrev": "N/A"
+   },
+   "pad": {
+    "name": "301",
+    "location": "Wenchang Space Launch Site, People's Republic of China",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": null,
+   "image_credit": null
   }
  ]
 }
