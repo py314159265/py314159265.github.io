@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:18:11Z",
+ "updated": "2026-11-30T20:58:20Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -79,11 +79,11 @@
    "net": "2026-12-02T20:30:00Z",
    "net_precision": "MIN",
    "window_start": "2026-12-02T20:30:00Z",
-   "window_end": "2026-12-03T00:30:00Z",
+   "window_end": "2026-12-02T23:30:00Z",
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
    },
    "provider": {
     "name": "SpaceX",
@@ -103,7 +103,15 @@
     "country": "United States of America"
    },
    "webcast_live": false,
-   "webcasts": [],
+   "webcasts": [
+    {
+     "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
+     "title": "NROL-132 Mission",
+     "publisher": "X",
+     "type": "Official Webcast",
+     "live": false
+    }
+   ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
    "image_credit": "SpaceX"
   },
@@ -154,14 +162,14 @@
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "slug": "falcon-9-block-5-oneweb-21",
    "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-06T00:00:00Z",
-   "net_precision": "DAY",
-   "window_start": "2026-12-06T00:00:00Z",
-   "window_end": "2026-12-06T00:00:00Z",
+   "net": "2026-12-06T15:44:00Z",
+   "net_precision": "MIN",
+   "window_start": "2026-12-06T15:44:00Z",
+   "window_end": "2026-12-06T16:48:00Z",
    "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC"
    },
    "provider": {
     "name": "SpaceX",
