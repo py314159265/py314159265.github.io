@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:26:18Z",
+ "updated": "2026-12-03T18:09:19Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -162,14 +162,14 @@
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
    "slug": "falcon-9-block-5-nrol-53",
    "name": "Falcon 9 Block 5 | NROL-53",
-   "net": "2026-12-10T13:50:00Z",
+   "net": "2026-12-10T14:01:00Z",
    "net_precision": "MIN",
-   "window_start": "2026-12-10T13:50:00Z",
-   "window_end": "2026-12-10T15:53:00Z",
+   "window_start": "2026-12-10T14:01:00Z",
+   "window_end": "2026-12-10T15:21:00Z",
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
    },
    "provider": {
     "name": "SpaceX",
@@ -189,7 +189,15 @@
     "country": "United States of America"
    },
    "webcast_live": false,
-   "webcasts": [],
+   "webcasts": [
+    {
+     "url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq",
+     "title": "NROL-53 Mission",
+     "publisher": "X",
+     "type": "Official Webcast",
+     "live": false
+    }
+   ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "image_credit": "SpaceX"
   },
