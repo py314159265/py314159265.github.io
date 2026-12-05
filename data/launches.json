@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:05:18Z",
+ "updated": "2026-12-05T20:58:23Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -32,24 +32,31 @@
     "location": "Vandenberg SFB, CA, USA",
     "country": "United States of America"
    },
-   "webcast_live": false,
+   "webcast_live": true,
    "webcasts": [
     {
      "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
      "title": "NROL-132 Mission",
      "publisher": "X",
      "type": "Official Webcast",
-     "live": false
+     "live": true
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=616dSPCHYio",
+     "title": "Live: SpaceX Falcon 9 rocket launches satellites for U.S. spy satellite agency from Vandenberg",
+     "publisher": "Spaceflight Now",
+     "type": "Unofficial Webcast",
+     "live": true
     },
     {
      "url": "https://www.youtube.com/watch?v=ojZZHkUU55g",
      "title": "GO! - SpaceX - Falcon 9 - NROL-132 - SLC-4E - Vandenberg Space Force Base, CA - Space Affairs Live",
      "publisher": "SPACE AFFAIRS",
      "type": "Unofficial Re-stream",
-     "live": false
+     "live": true
     }
    ],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20261205204359.jpeg",
    "image_credit": "SpaceX"
   },
   {
