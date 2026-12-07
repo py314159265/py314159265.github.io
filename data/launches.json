@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:30:23Z",
+ "updated": "2026-12-07T15:19:45Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -40,6 +40,20 @@
      "publisher": "X",
      "type": "Official Webcast",
      "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=AR5Vge3Cf48",
+     "title": "Watch live: SpaceX Falcon 9 rocket launches from California with 32 satellites for OneWeb",
+     "publisher": "Spaceflight Now",
+     "type": "Unofficial Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=oREOOdFlpJ8",
+     "title": "GO! - SpaceX - Falcon 9 - OneWeb 21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+     "publisher": "SPACE AFFAIRS",
+     "type": "Unofficial Re-stream",
+     "live": false
     }
    ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
@@ -79,41 +93,6 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
    "image_credit": "CASC"
-  },
-  {
-   "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-   "slug": "long-march-12-satnet-leo-group-tbd",
-   "name": "Long March 12 | SatNet LEO Group TBD?",
-   "net": "2026-12-10T07:00:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-10T07:00:00Z",
-   "window_end": "2026-12-10T10:00:00Z",
-   "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
-   },
-   "provider": {
-    "name": "China Aerospace Science and Technology Corporation",
-    "abbrev": "CASC"
-   },
-   "rocket": "Long March 12",
-   "mission": {
-    "name": "SatNet LEO Group TBD?",
-    "type": "Communications",
-    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Commercial LC-2",
-    "location": "Wenchang Space Launch Site, People's Republic of China",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
-   "image_credit": "Unknown"
   },
   {
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -159,6 +138,41 @@
    "image_credit": "SpaceX"
   },
   {
+   "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+   "slug": "long-march-4b-unknown-payload-2",
+   "name": "Long March 4B | Unknown Payload",
+   "net": "2026-12-11T03:10:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-11T03:03:00Z",
+   "window_end": "2026-12-11T03:31:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "China Aerospace Science and Technology Corporation",
+    "abbrev": "CASC"
+   },
+   "rocket": "Long March 4B",
+   "mission": {
+    "name": "Unknown Payload",
+    "type": "Unknown",
+    "description": "Details TBD.",
+    "orbit": "Unknown",
+    "orbit_abbrev": "N/A"
+   },
+   "pad": {
+    "name": "Launch Complex 9",
+    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
+   "image_credit": "CASC"
+  },
+  {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
    "slug": "falcon-9-block-5-ussf-xxx-th-4",
    "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
@@ -192,6 +206,41 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "image_credit": "SpaceX"
+  },
+  {
+   "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+   "slug": "long-march-12-satnet-leo-group-tbd",
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "net": "2026-12-14T07:25:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-14T07:18:00Z",
+   "window_end": "2026-12-14T07:48:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "China Aerospace Science and Technology Corporation",
+    "abbrev": "CASC"
+   },
+   "rocket": "Long March 12",
+   "mission": {
+    "name": "SatNet LEO Group TBD?",
+    "type": "Communications",
+    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Commercial LC-2",
+    "location": "Wenchang Space Launch Site, People's Republic of China",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
+   "image_credit": "Unknown"
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -1029,41 +1078,6 @@
    "webcasts": [],
    "image": null,
    "image_credit": null
-  },
-  {
-   "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-   "slug": "long-march-12a-flight-2",
-   "name": "Long March 12A | Flight 2",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Y",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "China Aerospace Science and Technology Corporation",
-    "abbrev": "CASC"
-   },
-   "rocket": "Long March 12A",
-   "mission": {
-    "name": "Flight 2",
-    "type": "Test Flight",
-    "description": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Long March 12 series Pad",
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_12a__image_thumbnail_20251224005750.jpeg",
-   "image_credit": "CASC"
   }
  ]
 }
