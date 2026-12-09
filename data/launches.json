@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:24:06Z",
+ "updated": "2026-12-09T04:47:51Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -41,10 +41,10 @@
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
    "slug": "falcon-9-block-5-nrol-53",
    "name": "Falcon 9 Block 5 | NROL-53",
-   "net": "2026-12-10T14:01:00Z",
+   "net": "2026-12-10T14:00:00Z",
    "net_precision": "MIN",
-   "window_start": "2026-12-10T14:01:00Z",
-   "window_end": "2026-12-10T15:21:00Z",
+   "window_start": "2026-12-10T14:00:00Z",
+   "window_end": "2026-12-10T15:20:00Z",
    "status": {
     "id": 1,
     "name": "Go for Launch",
@@ -332,6 +332,49 @@
    "webcasts": [
     {
      "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
+     "title": "Starlink Mission",
+     "publisher": "X",
+     "type": "Official Webcast",
+     "live": false
+    }
+   ],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+   "image_credit": "SpaceX"
+  },
+  {
+   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "slug": "falcon-9-block-5-starlink-group-15-19",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "net": "2026-12-21T20:30:00Z",
+   "net_precision": "MIN",
+   "window_start": "2026-12-21T20:30:00Z",
+   "window_end": "2026-12-22T00:30:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "SpaceX",
+    "abbrev": "SpX"
+   },
+   "rocket": "Falcon 9 Block 5",
+   "mission": {
+    "name": "Starlink Group 15-19",
+    "type": "Communications",
+    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [
+    {
+     "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
      "title": "Starlink Mission",
      "publisher": "X",
      "type": "Official Webcast",
@@ -1015,41 +1058,6 @@
    },
    "pad": {
     "name": "Commercial LC-2",
-    "location": "Wenchang Space Launch Site, People's Republic of China",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "8d2a11e2-51e3-4841-a616-d41589373025",
-   "slug": "long-march-10a-demo-flight",
-   "name": "Long March 10A | Demo Flight",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Y",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "China Aerospace Science and Technology Corporation",
-    "abbrev": "CASC"
-   },
-   "rocket": "Long March 10A",
-   "mission": {
-    "name": "Demo Flight",
-    "type": "Test Flight",
-    "description": "First test launch of CASC/CALT’s Long March 10A rocket. Payload is expected to be a prototype of the Low Earth Orbit mission version of the Mengzhou crew spacecraft.",
-    "orbit": "Unknown",
-    "orbit_abbrev": "N/A"
-   },
-   "pad": {
-    "name": "301",
     "location": "Wenchang Space Launch Site, People's Republic of China",
     "country": "China"
    },
