@@ -1,15 +1,50 @@
 {
- "updated": "2026-12-10T10:24:24Z",
+ "updated": "2026-12-11T05:52:05Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
+  {
+   "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+   "slug": "angara-12-kosmos-unknown-payload",
+   "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+   "net": "2026-12-11T06:00:00Z",
+   "net_precision": "DAY",
+   "window_start": "2026-12-11T06:00:00Z",
+   "window_end": "2026-12-11T21:00:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Russian Space Forces",
+    "abbrev": "VKS"
+   },
+   "rocket": "Angara 1.2",
+   "mission": {
+    "name": "Kosmos (Unknown Payload)",
+    "type": "Government/Top Secret",
+    "description": "Classified satellite(s) for the Russian military.",
+    "orbit": "Sun-Synchronous Orbit",
+    "orbit_abbrev": "SSO"
+   },
+   "pad": {
+    "name": "35/1",
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "country": "Russia"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193449.jpeg",
+   "image_credit": null
+  },
   {
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
    "slug": "falcon-9-block-5-nrol-53",
    "name": "Falcon 9 Block 5 | NROL-53",
-   "net": "2026-12-10T14:00:00Z",
+   "net": "2026-12-11T14:00:00Z",
    "net_precision": "MIN",
-   "window_start": "2026-12-10T14:00:00Z",
-   "window_end": "2026-12-10T15:20:00Z",
+   "window_start": "2026-12-11T14:00:00Z",
+   "window_end": "2026-12-11T15:20:00Z",
    "status": {
     "id": 1,
     "name": "Go for Launch",
@@ -35,10 +70,24 @@
    "webcast_live": false,
    "webcasts": [
     {
-     "url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq",
+     "url": "https://x.com/i/broadcasts/2rJRYjqaenZgAn",
      "title": "NROL-53 Mission",
      "publisher": "X",
      "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=pWOkk3kEZ-c",
+     "title": "Live: SpaceX Falcon 9 rocket launches secret mission for U.S. spy satellite agency from California",
+     "publisher": "Spaceflight Now",
+     "type": "Unofficial Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=DJYyO35gLOk",
+     "title": "GO! - SpaceX - Falcon 9 - NROL-53 - SLC-4E - Vandenberg Space Force Base, CA - Space Affairs Live",
+     "publisher": "SPACE AFFAIRS",
+     "type": "Unofficial Re-stream",
      "live": false
     }
    ],
@@ -46,48 +95,13 @@
    "image_credit": "SpaceX"
   },
   {
-   "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-   "slug": "long-march-4b-unknown-payload-2",
-   "name": "Long March 4B | Unknown Payload",
-   "net": "2026-12-11T03:10:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-11T03:03:00Z",
-   "window_end": "2026-12-11T03:31:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "China Aerospace Science and Technology Corporation",
-    "abbrev": "CASC"
-   },
-   "rocket": "Long March 4B",
-   "mission": {
-    "name": "Unknown Payload",
-    "type": "Unknown",
-    "description": "Details TBD.",
-    "orbit": "Unknown",
-    "orbit_abbrev": "N/A"
-   },
-   "pad": {
-    "name": "Launch Complex 9",
-    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
-   "image_credit": "CASC"
-  },
-  {
    "id": "548df42c-ae26-4cc9-921a-f0042941911a",
    "slug": "electron-blacksky-gen-3-6",
    "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-11T13:15:00Z",
+   "net": "2026-12-12T12:45:00Z",
    "net_precision": "HR",
-   "window_start": "2026-12-11T13:15:00Z",
-   "window_end": "2026-12-11T14:35:00Z",
+   "window_start": "2026-12-12T12:45:00Z",
+   "window_end": "2026-12-12T14:35:00Z",
    "status": {
     "id": 1,
     "name": "Go for Launch",
@@ -119,10 +133,10 @@
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
    "slug": "falcon-9-block-5-ussf-321",
    "name": "Falcon 9 Block 5 | USSF-321",
-   "net": "2026-12-13T00:20:00Z",
+   "net": "2026-12-14T00:11:00Z",
    "net_precision": "MIN",
-   "window_start": "2026-12-13T00:20:00Z",
-   "window_end": "2026-12-13T04:20:00Z",
+   "window_start": "2026-12-14T00:11:00Z",
+   "window_end": "2026-12-14T04:11:00Z",
    "status": {
     "id": 1,
     "name": "Go for Launch",
@@ -152,6 +166,13 @@
      "title": "USSF-321 Mission",
      "publisher": "X",
      "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=UBjU6bTe1iw",
+     "title": "GO! - SpaceX - Falcon 9 - USSF-321 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+     "publisher": "SPACE AFFAIRS",
+     "type": "Unofficial Re-stream",
      "live": false
     }
    ],
@@ -229,13 +250,48 @@
    "image_credit": null
   },
   {
+   "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+   "slug": "kinetica-1-unknown-payload",
+   "name": "Kinetica 1 | Unknown Payload",
+   "net": "2026-12-15T03:15:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-15T03:11:00Z",
+   "window_end": "2026-12-15T04:26:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "CAS Space",
+    "abbrev": "CAS"
+   },
+   "rocket": "Kinetica 1",
+   "mission": {
+    "name": "Unknown Payload",
+    "type": "Unknown",
+    "description": "Details TBD.",
+    "orbit": "Unknown",
+    "orbit_abbrev": "N/A"
+   },
+   "pad": {
+    "name": "Yellow Sea (launch location 6)",
+    "location": "Haiyang Oriental Spaceport",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png",
+   "image_credit": null
+  },
+  {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "slug": "falcon-9-block-5-ussf-xxx-r-8",
    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
-   "net": "2026-12-16T02:35:00Z",
+   "net": "2026-12-17T02:21:00Z",
    "net_precision": "MIN",
-   "window_start": "2026-12-16T02:35:00Z",
-   "window_end": "2026-12-16T06:35:00Z",
+   "window_start": "2026-12-17T02:21:00Z",
+   "window_end": "2026-12-17T06:21:00Z",
    "status": {
     "id": 8,
     "name": "To Be Confirmed",
@@ -262,41 +318,6 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "image_credit": "SpaceX"
-  },
-  {
-   "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-   "slug": "smart-dragon-3-unknown-payload",
-   "name": "Smart Dragon 3 | Unknown Payload",
-   "net": "2026-12-17T02:00:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-17T02:00:00Z",
-   "window_end": "2026-12-17T06:00:00Z",
-   "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
-   },
-   "provider": {
-    "name": "China Rocket Co. Ltd.",
-    "abbrev": "CHNR"
-   },
-   "rocket": "Smart Dragon 3",
-   "mission": {
-    "name": "Unknown Payload",
-    "type": "Unknown",
-    "description": "Details TBD.",
-    "orbit": "Unknown",
-    "orbit_abbrev": "N/A"
-   },
-   "pad": {
-    "name": "Rizhao offshore launch location",
-    "location": "Haiyang Oriental Spaceport",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_thumbnail_20240925074607.jpeg",
-   "image_credit": "CASC"
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -329,52 +350,24 @@
     "country": "French Guiana"
    },
    "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
-   "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
-  },
-  {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "slug": "falcon-9-block-5-starlink-group-15-21",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-18T21:14:00Z",
-   "net_precision": "MIN",
-   "window_start": "2026-12-18T21:14:00Z",
-   "window_end": "2026-12-19T01:14:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "Starlink Group 15-21",
-    "type": "Communications",
-    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
    "webcasts": [
     {
-     "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
-     "title": "Starlink Mission",
-     "publisher": "X",
+     "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
+     "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
+     "publisher": "Arianespace",
+     "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+     "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
+     "publisher": "Arianespace",
      "type": "Official Webcast",
      "live": false
     }
    ],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-   "image_credit": "SpaceX"
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+   "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -420,6 +413,49 @@
    "image_credit": "SpaceX"
   },
   {
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "slug": "falcon-9-block-5-starlink-group-15-21",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "net": "2026-12-19T16:35:00Z",
+   "net_precision": "MIN",
+   "window_start": "2026-12-19T16:35:00Z",
+   "window_end": "2026-12-19T20:35:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "SpaceX",
+    "abbrev": "SpX"
+   },
+   "rocket": "Falcon 9 Block 5",
+   "mission": {
+    "name": "Starlink Group 15-21",
+    "type": "Communications",
+    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [
+    {
+     "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
+     "title": "Starlink Mission",
+     "publisher": "X",
+     "type": "Official Webcast",
+     "live": false
+    }
+   ],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+   "image_credit": "SpaceX"
+  },
+  {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
    "slug": "long-march-8a-satnet-leo-group-tbd",
    "name": "Long March 8A | SatNet LEO Group TBD?",
@@ -458,10 +494,10 @@
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "slug": "falcon-9-block-5-starlink-group-15-19",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "net": "2026-12-21T20:30:00Z",
+   "net": "2026-12-22T20:16:00Z",
    "net_precision": "MIN",
-   "window_start": "2026-12-21T20:30:00Z",
-   "window_end": "2026-12-22T00:30:00Z",
+   "window_start": "2026-12-22T20:16:00Z",
+   "window_end": "2026-12-23T00:16:00Z",
    "status": {
     "id": 1,
     "name": "Go for Launch",
