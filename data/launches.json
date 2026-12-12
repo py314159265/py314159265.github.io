@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:29:04Z",
+ "updated": "2026-12-12T14:47:32Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -201,16 +201,16 @@
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-   "slug": "falcon-9-block-5-ussf-xxx-r-8",
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+   "slug": "falcon-9-block-5-ussf-491",
+   "name": "Falcon 9 Block 5 | USSF-491",
    "net": "2026-12-17T02:21:00Z",
    "net_precision": "MIN",
    "window_start": "2026-12-17T02:21:00Z",
    "window_end": "2026-12-17T06:21:00Z",
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
    },
    "provider": {
     "name": "SpaceX",
@@ -218,9 +218,9 @@
    },
    "rocket": "Falcon 9 Block 5",
    "mission": {
-    "name": "USSF-xxx (\"R-8\")",
+    "name": "USSF-491",
     "type": "Government/Top Secret",
-    "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
     "orbit": "Low Earth Orbit",
     "orbit_abbrev": "LEO"
    },
@@ -230,7 +230,15 @@
     "country": "United States of America"
    },
    "webcast_live": false,
-   "webcasts": [],
+   "webcasts": [
+    {
+     "url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
+     "title": "USSF-491 Mission",
+     "publisher": "X",
+     "type": "Official Webcast",
+     "live": false
+    }
+   ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "image_credit": "SpaceX"
   },
