@@ -1,48 +1,13 @@
 {
- "updated": "2026-12-13T06:25:35Z",
+ "updated": "2026-12-13T23:47:30Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
-  {
-   "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-   "slug": "electron-blacksky-gen-3-6",
-   "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-13T12:15:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-13T12:15:00Z",
-   "window_end": "2026-12-13T14:35:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
-   },
-   "rocket": "Electron",
-   "mission": {
-    "name": "BlackSky Gen-3 6",
-    "type": "Earth Science",
-    "description": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "country": "New Zealand"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
-  },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
    "slug": "falcon-9-block-5-ussf-321",
    "name": "Falcon 9 Block 5 | USSF-321",
-   "net": "2026-12-14T00:11:00Z",
-   "net_precision": "MIN",
+   "net": "2026-12-14T02:10:58Z",
+   "net_precision": "SEC",
    "window_start": "2026-12-14T00:11:00Z",
    "window_end": "2026-12-14T04:11:00Z",
    "status": {
@@ -84,10 +49,10 @@
      "live": false
     },
     {
-     "url": "https://www.youtube.com/watch?v=UBjU6bTe1iw",
-     "title": "GO! - SpaceX - Falcon 9 - USSF-321 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-     "publisher": "SPACE AFFAIRS",
-     "type": "Unofficial Re-stream",
+     "url": "https://www.youtube.com/watch?v=7TI9xdmhjt0",
+     "title": "SpaceX Falcon 9 rocket launches U.S. Space Force satellites from Vandenberg, California",
+     "publisher": "Spaceflight Now",
+     "type": "Unofficial Webcast",
      "live": false
     }
    ],
@@ -130,13 +95,13 @@
    "image_credit": "Unknown"
   },
   {
-   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-   "slug": "haste-blizzard",
-   "name": "HASTE | Blizzard",
-   "net": "2026-12-14T17:30:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-14T17:30:00Z",
-   "window_end": "2026-12-14T23:15:00Z",
+   "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+   "slug": "electron-blacksky-gen-3-6",
+   "name": "Electron | BlackSky Gen-3 6",
+   "net": "2026-12-14T12:00:00Z",
+   "net_precision": "MIN",
+   "window_start": "2026-12-14T11:45:00Z",
+   "window_end": "2026-12-14T14:35:00Z",
    "status": {
     "id": 1,
     "name": "Go for Launch",
@@ -148,16 +113,16 @@
    },
    "rocket": "Electron",
    "mission": {
-    "name": "Blizzard",
-    "type": "Government/Top Secret",
-    "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-    "orbit": "Suborbital",
-    "orbit_abbrev": "Sub"
+    "name": "BlackSky Gen-3 6",
+    "type": "Earth Science",
+    "description": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
    },
    "pad": {
-    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-    "location": "Wallops Flight Facility, Virginia, USA",
-    "country": "United States of America"
+    "name": "Unknown Pad",
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "country": "New Zealand"
    },
    "webcast_live": false,
    "webcasts": [],
@@ -200,6 +165,41 @@
    "image_credit": null
   },
   {
+   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+   "slug": "haste-blizzard",
+   "name": "HASTE | Blizzard",
+   "net": "2026-12-15T17:30:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-15T17:30:00Z",
+   "window_end": "2026-12-15T23:15:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Rocket Lab",
+    "abbrev": "RL"
+   },
+   "rocket": "Electron",
+   "mission": {
+    "name": "Blizzard",
+    "type": "Government/Top Secret",
+    "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+    "orbit": "Suborbital",
+    "orbit_abbrev": "Sub"
+   },
+   "pad": {
+    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+    "location": "Wallops Flight Facility, Virginia, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+   "image_credit": null
+  },
+  {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "slug": "falcon-9-block-5-ussf-491",
    "name": "Falcon 9 Block 5 | USSF-491",
@@ -236,6 +236,13 @@
      "title": "USSF-491 Mission",
      "publisher": "X",
      "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=-ViTRYm3coQ",
+     "title": "GO! - SpaceX - Falcon 9 - USSF-491 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+     "publisher": "SPACE AFFAIRS",
+     "type": "Unofficial Re-stream",
      "live": false
     }
    ],
@@ -330,6 +337,13 @@
      "publisher": "X",
      "type": "Official Webcast",
      "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XjiPXy16CPo",
+     "title": "GO! - SpaceX - Falcon 9 - Amazon LEO (LF-04) - SLC-40 - Cape Canaveral SFS - Space Affairs Live",
+     "publisher": "SPACE AFFAIRS",
+     "type": "Unofficial Re-stream",
+     "live": false
     }
    ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
@@ -372,6 +386,13 @@
      "title": "Starlink Mission",
      "publisher": "X",
      "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=z9uME3O2xHk",
+     "title": "GO! - SpaceX - Falcon 9 - Starlink 15-21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+     "publisher": "SPACE AFFAIRS",
+     "type": "Unofficial Re-stream",
      "live": false
     }
    ],
@@ -450,6 +471,13 @@
      "title": "Starlink Mission",
      "publisher": "X",
      "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
+     "title": "GO! - SpaceX - Falcon 9 - Starlink 15-19 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+     "publisher": "SPACE AFFAIRS",
+     "type": "Unofficial Re-stream",
      "live": false
     }
    ],
