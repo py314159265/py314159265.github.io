@@ -1,42 +1,7 @@
 {
- "updated": "2026-12-14T14:02:28Z",
+ "updated": "2026-12-15T11:26:39Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
-  {
-   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-   "slug": "haste-blizzard",
-   "name": "HASTE | Blizzard",
-   "net": "2026-12-15T17:30:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-15T17:30:00Z",
-   "window_end": "2026-12-15T23:15:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
-   },
-   "rocket": "Electron",
-   "mission": {
-    "name": "Blizzard",
-    "type": "Government/Top Secret",
-    "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-    "orbit": "Suborbital",
-    "orbit_abbrev": "Sub"
-   },
-   "pad": {
-    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-    "location": "Wallops Flight Facility, Virginia, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
-  },
   {
    "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
    "slug": "kinetica-1-unknown-payload",
@@ -70,6 +35,41 @@
    "webcast_live": false,
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png",
+   "image_credit": null
+  },
+  {
+   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+   "slug": "haste-blizzard",
+   "name": "HASTE | Blizzard",
+   "net": "2026-12-16T17:30:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-16T17:30:00Z",
+   "window_end": "2026-12-16T23:15:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Rocket Lab",
+    "abbrev": "RL"
+   },
+   "rocket": "Electron",
+   "mission": {
+    "name": "Blizzard",
+    "type": "Government/Top Secret",
+    "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+    "orbit": "Suborbital",
+    "orbit_abbrev": "Sub"
+   },
+   "pad": {
+    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+    "location": "Wallops Flight Facility, Virginia, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
    "image_credit": null
   },
   {
@@ -315,6 +315,41 @@
    "image_credit": "SpaceX"
   },
   {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "slug": "starship-starlink-group-31-3-starship-flight-16",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-20T21:00:00Z",
+   "net_precision": "MIN",
+   "window_start": "2026-12-20T21:00:00Z",
+   "window_end": "2026-12-20T22:15:00Z",
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC"
+   },
+   "provider": {
+    "name": "SpaceX",
+    "abbrev": "SpX"
+   },
+   "rocket": "Starship V3",
+   "mission": {
+    "name": "Starlink Group 31-3 (Starship Flight 16)",
+    "type": "Communications",
+    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Orbital Launch Pad 2",
+    "location": "SpaceX Starbase, TX, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
+   "image_credit": "SpaceX"
+  },
+  {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
    "slug": "long-march-8a-satnet-leo-group-tbd",
    "name": "Long March 8A | SatNet LEO Group TBD?",
@@ -408,9 +443,9 @@
    "window_start": "2026-12-23T09:44:00Z",
    "window_end": "2026-12-23T09:44:00Z",
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
    },
    "provider": {
     "name": "Avio S.p.A",
@@ -420,7 +455,7 @@
    "mission": {
     "name": "IRIDE 1",
     "type": "Earth Science",
-    "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
+    "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
     "orbit": "Sun-Synchronous Orbit",
     "orbit_abbrev": "SSO"
    },
@@ -467,41 +502,6 @@
    "webcast_live": false,
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "image_credit": "SpaceX"
-  },
-  {
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "slug": "starship-starlink-group-31-3-starship-flight-16",
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "M",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Starship V3",
-   "mission": {
-    "name": "Starlink Group 31-3 (Starship Flight 16)",
-    "type": "Communications",
-    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Orbital Launch Pad 2",
-    "location": "SpaceX Starbase, TX, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
    "image_credit": "SpaceX"
   },
   {
@@ -713,41 +713,6 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "image_credit": "SpaceX"
-  },
-  {
-   "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
-   "slug": "electron-iqps-launch-11",
-   "name": "Electron | iQPS Launch 11",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Y",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
-   },
-   "rocket": "Electron",
-   "mission": {
-    "name": "iQPS Launch 11",
-    "type": "Earth Science",
-    "description": "Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "country": "New Zealand"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
   },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -1121,6 +1086,41 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vikram-i_on_lau_image_thumbnail_20260717052523.jpeg",
    "image_credit": "Skyroot Aerospace"
+  },
+  {
+   "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
+   "slug": "h3-30-igs-optical-time-diversification-1",
+   "name": "H3-30 | IGS Optical Time Diversification 1",
+   "net": "2027-01-10T23:00:00Z",
+   "net_precision": "MIN",
+   "window_start": "2027-01-10T23:00:00Z",
+   "window_end": "2027-01-11T01:00:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Mitsubishi Heavy Industries",
+    "abbrev": "MHI"
+   },
+   "rocket": "H3-30",
+   "mission": {
+    "name": "IGS Optical Time Diversification 1",
+    "type": "Government/Top Secret",
+    "description": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.\r\n\r\nThe Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Yoshinobu Launch Complex LP-2",
+    "location": "Tanegashima Space Center, Japan",
+    "country": "Japan"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_thumbnail_20261120032630.jpeg",
+   "image_credit": "JAXA"
   }
  ]
 }
