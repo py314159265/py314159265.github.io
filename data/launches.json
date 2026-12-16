@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:56:30Z",
+ "updated": "2026-12-16T17:13:43Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -41,8 +41,8 @@
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "slug": "falcon-9-block-5-ussf-491",
    "name": "Falcon 9 Block 5 | USSF-491",
-   "net": "2026-12-17T02:21:00Z",
-   "net_precision": "MIN",
+   "net": "2026-12-17T02:25:37Z",
+   "net_precision": "SEC",
    "window_start": "2026-12-17T02:21:00Z",
    "window_end": "2026-12-17T06:21:00Z",
    "status": {
@@ -74,6 +74,13 @@
      "title": "USSF-491 Mission",
      "publisher": "X",
      "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ardNhXWfoiM",
+     "title": "SpaceX Falcon 9 rocket launches from California on secretive mission for U.S. Space Force",
+     "publisher": "Spaceflight Now",
+     "type": "Unofficial Webcast",
      "live": false
     },
     {
