@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T00:03:39Z",
+ "updated": "2026-12-17T05:51:11Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "slug": "falcon-9-block-5-ussf-491",
    "name": "Falcon 9 Block 5 | USSF-491",
-   "net": "2026-12-17T04:16:56Z",
+   "net": "2026-12-17T06:19:16Z",
    "net_precision": "SEC",
    "window_start": "2026-12-17T02:21:00Z",
    "window_end": "2026-12-17T06:21:00Z",
@@ -32,7 +32,7 @@
     "location": "Vandenberg SFB, CA, USA",
     "country": "United States of America"
    },
-   "webcast_live": false,
+   "webcast_live": true,
    "webcasts": [
     {
      "url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
@@ -46,7 +46,7 @@
      "title": "SpaceX Falcon 9 rocket launches from California on secretive mission for U.S. Space Force",
      "publisher": "Spaceflight Now",
      "type": "Unofficial Webcast",
-     "live": false
+     "live": true
     },
     {
      "url": "https://www.youtube.com/watch?v=-ViTRYm3coQ",
@@ -191,6 +191,13 @@
      "live": false
     },
     {
+     "url": "https://www.youtube.com/watch?v=y1ltvm3biZM",
+     "title": "SpaceX Launches Falcon 9 with Amazon LEO (LF-04)",
+     "publisher": "NASASpaceflight",
+     "type": "Unofficial Webcast",
+     "live": false
+    },
+    {
      "url": "https://www.youtube.com/watch?v=XjiPXy16CPo",
      "title": "GO! - SpaceX - Falcon 9 - Amazon LEO (LF-04) - SLC-40 - Cape Canaveral SFS - Space Affairs Live",
      "publisher": "SPACE AFFAIRS",
@@ -282,7 +289,22 @@
     "country": "United States of America"
    },
    "webcast_live": false,
-   "webcasts": [],
+   "webcasts": [
+    {
+     "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
+     "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
+     "publisher": "NASASpaceflight",
+     "type": "Unofficial Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI",
+     "title": "GO! - SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - Space Affairs Live",
+     "publisher": "SPACE AFFAIRS",
+     "type": "Unofficial Re-stream",
+     "live": false
+    }
+   ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
    "image_credit": "SpaceX"
   },
