@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:00:11Z",
+ "updated": "2026-12-17T23:38:07Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -322,6 +322,41 @@
    "image_credit": null
   },
   {
+   "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+   "slug": "kuaizhou-11-unknown-payload",
+   "name": "Kuaizhou 11 | Unknown Payload",
+   "net": "2026-12-21T18:35:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-21T18:28:00Z",
+   "window_end": "2026-12-21T18:50:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "ExPace",
+    "abbrev": "EP"
+   },
+   "rocket": "Kuaizhou 11",
+   "mission": {
+    "name": "Unknown Payload",
+    "type": "Unknown",
+    "description": "Details TBD.",
+    "orbit": "Unknown",
+    "orbit_abbrev": "N/A"
+   },
+   "pad": {
+    "name": "Launch Area 95A",
+    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
+   "image_credit": "中国航天科工"
+  },
+  {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "slug": "falcon-9-block-5-starlink-group-15-19",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -405,6 +440,111 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
    "image_credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin"
+  },
+  {
+   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+   "slug": "long-march-2c-unknown-payload",
+   "name": "Long March 2C | Unknown Payload",
+   "net": "2026-12-24T14:25:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-24T14:21:00Z",
+   "window_end": "2026-12-24T14:46:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "China Aerospace Science and Technology Corporation",
+    "abbrev": "CASC"
+   },
+   "rocket": "Long March 2C",
+   "mission": {
+    "name": "Unknown Payload",
+    "type": "Unknown",
+    "description": "Details TBD.",
+    "orbit": "Unknown",
+    "orbit_abbrev": "N/A"
+   },
+   "pad": {
+    "name": "Launch Complex 3 (LC-3/LA-1)",
+    "location": "Xichang Satellite Launch Center, People's Republic of China",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193713.jpeg",
+   "image_credit": null
+  },
+  {
+   "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+   "slug": "long-march-4b-unknown-payload",
+   "name": "Long March 4B | Unknown Payload",
+   "net": "2026-12-26T10:00:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-26T10:00:00Z",
+   "window_end": "2026-12-26T13:00:00Z",
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC"
+   },
+   "provider": {
+    "name": "China Aerospace Science and Technology Corporation",
+    "abbrev": "CASC"
+   },
+   "rocket": "Long March 4B",
+   "mission": {
+    "name": "Unknown Payload",
+    "type": "Unknown",
+    "description": "Details TBD.",
+    "orbit": "Unknown",
+    "orbit_abbrev": "N/A"
+   },
+   "pad": {
+    "name": "Launch Area 94 (SLS-2 / 603)",
+    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
+   "image_credit": "CASC"
+  },
+  {
+   "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+   "slug": "long-march-12-satnet-leo-group-tbd",
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "net": "2026-12-28T20:00:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-28T20:00:00Z",
+   "window_end": "2026-12-28T23:00:00Z",
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC"
+   },
+   "provider": {
+    "name": "China Aerospace Science and Technology Corporation",
+    "abbrev": "CASC"
+   },
+   "rocket": "Long March 12",
+   "mission": {
+    "name": "SatNet LEO Group TBD?",
+    "type": "Communications",
+    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Commercial LC-2",
+    "location": "Wenchang Space Launch Site, People's Republic of China",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
+   "image_credit": "Unknown"
   },
   {
    "id": "e61d353c-db55-4a57-8184-0fab187231e6",
@@ -687,41 +827,6 @@
    "image_credit": "SpaceX"
   },
   {
-   "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
-   "slug": "gravity-2-demo-flight",
-   "name": "Gravity-2 | Demo Flight",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Y",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "Orienspace Technology",
-    "abbrev": "OrienSpace"
-   },
-   "rocket": "Gravity-2",
-   "mission": {
-    "name": "Demo Flight",
-    "type": "Test Flight",
-    "description": "First test launch of OrienSpace’s Gravity-2 rocket.",
-    "orbit": "Unknown",
-    "orbit_abbrev": "N/A"
-   },
-   "pad": {
-    "name": "Unknown launch location",
-    "location": "Haiyang Oriental Spaceport",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": null,
-   "image_credit": null
-  },
-  {
    "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
    "slug": "haste-leidos-4",
    "name": "HASTE | Leidos-4",
@@ -777,76 +882,6 @@
    "webcast_live": false,
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
-  },
-  {
-   "id": "84f8dd64-8146-45e1-b34c-7df662a59c65",
-   "slug": "hyperbola-3-demo-flight",
-   "name": "Hyperbola-3 | Demo Flight",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Y",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "i-Space",
-    "abbrev": "i-Space"
-   },
-   "rocket": "Hyperbola-3",
-   "mission": {
-    "name": "Demo Flight",
-    "type": "Test Flight",
-    "description": "First test launch of i-Space’s Hyperbola-3 rocket.",
-    "orbit": "Unknown",
-    "orbit_abbrev": "N/A"
-   },
-   "pad": {
-    "name": "Commercial LC-2",
-    "location": "Wenchang Space Launch Site, People's Republic of China",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": null,
-   "image_credit": null
-  },
-  {
-   "id": "8d2a11e2-51e3-4841-a616-d41589373025",
-   "slug": "long-march-10a-demo-flight",
-   "name": "Long March 10A | Demo Flight",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Y",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "China Aerospace Science and Technology Corporation",
-    "abbrev": "CASC"
-   },
-   "rocket": "Long March 10A",
-   "mission": {
-    "name": "Demo Flight",
-    "type": "Test Flight",
-    "description": "First test launch of CASC/CALT’s Long March 10A rocket. Payload is expected to be a prototype of the Low Earth Orbit mission version of the Mengzhou crew spacecraft.",
-    "orbit": "Unknown",
-    "orbit_abbrev": "N/A"
-   },
-   "pad": {
-    "name": "301",
-    "location": "Wenchang Space Launch Site, People's Republic of China",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": null,
    "image_credit": null
   },
   {
@@ -918,41 +953,6 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192440.png",
    "image_credit": "Yonhap"
-  },
-  {
-   "id": "a8d8d683-3ab0-40ab-beb0-e66bb55afd91",
-   "slug": "nebula-1-demo-flight",
-   "name": "Nebula-1 | Demo Flight",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Y",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "Deep Blue Aerospace",
-    "abbrev": "DBA Space"
-   },
-   "rocket": "Nebula-1",
-   "mission": {
-    "name": "Demo Flight",
-    "type": "Test Flight",
-    "description": "First test launch of Deep Blue Aerospace’s Nebula-1 rocket.\r\n\r\nThe test flight profile is reported to be sub-orbital.",
-    "orbit": "Suborbital",
-    "orbit_abbrev": "Sub"
-   },
-   "pad": {
-    "name": "Land Launch Pad 1",
-    "location": "Haiyang Oriental Spaceport",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": null,
-   "image_credit": null
   },
   {
    "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
