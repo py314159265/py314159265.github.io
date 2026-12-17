@@ -1,47 +1,12 @@
 {
- "updated": "2026-12-16T17:13:43Z",
+ "updated": "2026-12-17T00:03:39Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
-  {
-   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-   "slug": "haste-blizzard",
-   "name": "HASTE | Blizzard",
-   "net": "2026-12-16T17:30:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-16T17:30:00Z",
-   "window_end": "2026-12-16T23:15:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
-   },
-   "rocket": "Electron",
-   "mission": {
-    "name": "Blizzard",
-    "type": "Government/Top Secret",
-    "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-    "orbit": "Suborbital",
-    "orbit_abbrev": "Sub"
-   },
-   "pad": {
-    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-    "location": "Wallops Flight Facility, Virginia, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
-  },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "slug": "falcon-9-block-5-ussf-491",
    "name": "Falcon 9 Block 5 | USSF-491",
-   "net": "2026-12-17T02:25:37Z",
+   "net": "2026-12-17T04:16:56Z",
    "net_precision": "SEC",
    "window_start": "2026-12-17T02:21:00Z",
    "window_end": "2026-12-17T06:21:00Z",
@@ -1127,6 +1092,41 @@
    "webcast_live": false,
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193538.jpeg",
+   "image_credit": null
+  },
+  {
+   "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
+   "slug": "kairos-jsdf-sda-demonstration-satellite",
+   "name": "KAIROS | JSDF SDA Demonstration satellite",
+   "net": "2027-01-22T06:00:00Z",
+   "net_precision": "MIN",
+   "window_start": "2027-01-22T06:00:00Z",
+   "window_end": "2027-01-22T06:20:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Space One",
+    "abbrev": "Space One"
+   },
+   "rocket": "Kii-based Advanced & Instant ROcket System",
+   "mission": {
+    "name": "JSDF SDA Demonstration satellite",
+    "type": "Space Situational Awareness",
+    "description": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
+    "orbit": "Sun-Synchronous Orbit",
+    "orbit_abbrev": "SSO"
+   },
+   "pad": {
+    "name": "Space One Launch Pad",
+    "location": "Spaceport Kii, Japan",
+    "country": "Japan"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193657.jpeg",
    "image_credit": null
   }
  ]
