@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:54:31Z",
+ "updated": "2026-12-18T23:42:23Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -42,9 +42,9 @@
      "live": false
     },
     {
-     "url": "https://www.youtube.com/watch?v=y1ltvm3biZM",
-     "title": "SpaceX Launches Falcon 9 with Amazon LEO (LF-04)",
-     "publisher": "NASASpaceflight",
+     "url": "https://www.youtube.com/watch?v=DS0Njsyy3ts",
+     "title": "Live: SpaceX Falcon 9 rocket launches from Cape Canaveral with Amazon Leo satellites",
+     "publisher": "Spaceflight Now",
      "type": "Unofficial Webcast",
      "live": false
     },
@@ -58,6 +58,56 @@
    ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "image_credit": "SpaceX"
+  },
+  {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "slug": "ariane-62-metop-sg-b1",
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-20T00:36:00Z",
+   "net_precision": "MIN",
+   "window_start": "2026-12-20T00:36:00Z",
+   "window_end": "2026-12-20T00:36:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Arianespace",
+    "abbrev": "ASA"
+   },
+   "rocket": "Ariane 62",
+   "mission": {
+    "name": "Metop-SG B1",
+    "type": "Earth Science",
+    "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+    "orbit": "Sun-Synchronous Orbit",
+    "orbit_abbrev": "SSO"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 4",
+    "location": "Guiana Space Centre, French Guiana",
+    "country": "French Guiana"
+   },
+   "webcast_live": false,
+   "webcasts": [
+    {
+     "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
+     "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
+     "publisher": "Arianespace",
+     "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
+     "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
+     "publisher": "Arianespace",
+     "type": "Official Webcast",
+     "live": false
+    }
+   ],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+   "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -228,41 +278,6 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
    "image_credit": "中国航天科工"
-  },
-  {
-   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-   "slug": "electron-loxsat-1",
-   "name": "Electron | LOXSAT 1",
-   "net": "2026-12-22T01:45:00Z",
-   "net_precision": "MIN",
-   "window_start": "2026-12-22T01:45:00Z",
-   "window_end": "2026-12-22T01:45:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
-   },
-   "rocket": "Electron",
-   "mission": {
-    "name": "LOXSAT 1",
-    "type": "Technology",
-    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "country": "New Zealand"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
   },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -456,16 +471,16 @@
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "slug": "falcon-9-block-5-ussf-xxx-r-9",
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+   "slug": "falcon-9-block-5-ussf-494",
+   "name": "Falcon 9 Block 5 | USSF-494",
    "net": "2026-12-28T01:48:00Z",
    "net_precision": "MIN",
    "window_start": "2026-12-28T01:48:00Z",
    "window_end": "2026-12-28T05:48:00Z",
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
    },
    "provider": {
     "name": "SpaceX",
@@ -473,7 +488,7 @@
    },
    "rocket": "Falcon 9 Block 5",
    "mission": {
-    "name": "USSF-xxx (\"R-9\")",
+    "name": "USSF-494",
     "type": "Government/Top Secret",
     "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
     "orbit": "Low Earth Orbit",
@@ -485,7 +500,15 @@
     "country": "United States of America"
    },
    "webcast_live": false,
-   "webcasts": [],
+   "webcasts": [
+    {
+     "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
+     "title": "USSF-494 Mission",
+     "publisher": "X",
+     "type": "Official Webcast",
+     "live": false
+    }
+   ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "image_credit": "SpaceX"
   },
@@ -525,9 +548,9 @@
    "image_credit": "Unknown"
   },
   {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "slug": "ariane-62-metop-sg-b1",
-   "name": "Ariane 62 | Metop-SG B1",
+   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+   "slug": "electron-loxsat-1",
+   "name": "Electron | LOXSAT 1",
    "net": "2026-12-31T00:00:00Z",
    "net_precision": "M",
    "window_start": "2026-12-31T00:00:00Z",
@@ -538,48 +561,26 @@
     "abbrev": "TBD"
    },
    "provider": {
-    "name": "Arianespace",
-    "abbrev": "ASA"
+    "name": "Rocket Lab",
+    "abbrev": "RL"
    },
-   "rocket": "Ariane 62",
+   "rocket": "Electron",
    "mission": {
-    "name": "Metop-SG B1",
-    "type": "Earth Science",
-    "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-    "orbit": "Sun-Synchronous Orbit",
-    "orbit_abbrev": "SSO"
+    "name": "LOXSAT 1",
+    "type": "Technology",
+    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
    },
    "pad": {
-    "name": "Ariane Launch Area 4",
-    "location": "Guiana Space Centre, French Guiana",
-    "country": "French Guiana"
+    "name": "Unknown Pad",
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "country": "New Zealand"
    },
    "webcast_live": false,
-   "webcasts": [
-    {
-     "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
-     "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
-     "publisher": "Arianespace",
-     "type": "Official Webcast",
-     "live": false
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=bb47_l6WIGs",
-     "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
-     "publisher": "European Space Agency, ESA",
-     "type": "Official Webcast",
-     "live": false
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
-     "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
-     "publisher": "Arianespace",
-     "type": "Official Webcast",
-     "live": false
-    }
-   ],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
-   "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+   "image_credit": null
   },
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
