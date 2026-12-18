@@ -1,19 +1,54 @@
 {
- "updated": "2026-12-17T23:38:07Z",
+ "updated": "2026-12-18T05:21:30Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "slug": "ariane-62-metop-sg-b1",
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-18T00:36:00Z",
-   "net_precision": "MIN",
-   "window_start": "2026-12-18T00:36:00Z",
-   "window_end": "2026-12-18T00:36:00Z",
+   "id": "71b49ac5-941f-4804-9943-e9346877914a",
+   "slug": "long-march-6a-unknown-payload",
+   "name": "Long March 6A | Unknown Payload",
+   "net": "2026-12-18T17:10:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-18T17:04:00Z",
+   "window_end": "2026-12-18T17:25:00Z",
    "status": {
     "id": 1,
     "name": "Go for Launch",
     "abbrev": "Go"
+   },
+   "provider": {
+    "name": "China Aerospace Science and Technology Corporation",
+    "abbrev": "CASC"
+   },
+   "rocket": "Long March 6A",
+   "mission": {
+    "name": "Unknown Payload",
+    "type": "Unknown",
+    "description": "Details TBD.",
+    "orbit": "Unknown",
+    "orbit_abbrev": "N/A"
+   },
+   "pad": {
+    "name": "Launch Complex 9A",
+    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_thumbnail_20251209050224.jpeg",
+   "image_credit": "CCTV"
+  },
+  {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "slug": "ariane-62-metop-sg-b1",
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-19T00:37:05Z",
+   "net_precision": "SEC",
+   "window_start": "2026-12-19T00:37:05Z",
+   "window_end": "2026-12-19T00:37:05Z",
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC"
    },
    "provider": {
     "name": "Arianespace",
@@ -58,41 +93,6 @@
    ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
    "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
-  },
-  {
-   "id": "71b49ac5-941f-4804-9943-e9346877914a",
-   "slug": "long-march-6a-unknown-payload",
-   "name": "Long March 6A | Unknown Payload",
-   "net": "2026-12-18T17:10:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-18T17:04:00Z",
-   "window_end": "2026-12-18T17:25:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "China Aerospace Science and Technology Corporation",
-    "abbrev": "CASC"
-   },
-   "rocket": "Long March 6A",
-   "mission": {
-    "name": "Unknown Payload",
-    "type": "Unknown",
-    "description": "Details TBD.",
-    "orbit": "Unknown",
-    "orbit_abbrev": "N/A"
-   },
-   "pad": {
-    "name": "Launch Complex 9A",
-    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_thumbnail_20251209050224.jpeg",
-   "image_credit": "CCTV"
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -155,10 +155,10 @@
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-19T16:35:00Z",
+   "net": "2026-12-20T20:45:00Z",
    "net_precision": "MIN",
-   "window_start": "2026-12-19T16:35:00Z",
-   "window_end": "2026-12-19T20:35:00Z",
+   "window_start": "2026-12-20T20:45:00Z",
+   "window_end": "2026-12-21T00:45:00Z",
    "status": {
     "id": 1,
     "name": "Go for Launch",
@@ -287,41 +287,6 @@
    "image_credit": "CASC"
   },
   {
-   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-   "slug": "electron-loxsat-1",
-   "name": "Electron | LOXSAT 1",
-   "net": "2026-12-21T01:45:00Z",
-   "net_precision": "MIN",
-   "window_start": "2026-12-21T01:45:00Z",
-   "window_end": "2026-12-21T01:45:00Z",
-   "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
-   },
-   "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
-   },
-   "rocket": "Electron",
-   "mission": {
-    "name": "LOXSAT 1",
-    "type": "Technology",
-    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "country": "New Zealand"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
-  },
-  {
    "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
    "slug": "kuaizhou-11-unknown-payload",
    "name": "Kuaizhou 11 | Unknown Payload",
@@ -355,6 +320,41 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
    "image_credit": "中国航天科工"
+  },
+  {
+   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+   "slug": "electron-loxsat-1",
+   "name": "Electron | LOXSAT 1",
+   "net": "2026-12-22T01:45:00Z",
+   "net_precision": "MIN",
+   "window_start": "2026-12-22T01:45:00Z",
+   "window_end": "2026-12-22T01:45:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Rocket Lab",
+    "abbrev": "RL"
+   },
+   "rocket": "Electron",
+   "mission": {
+    "name": "LOXSAT 1",
+    "type": "Technology",
+    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "country": "New Zealand"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+   "image_credit": null
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -509,6 +509,41 @@
    "webcast_live": false,
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
+   "image_credit": "CASC"
+  },
+  {
+   "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+   "slug": "smart-dragon-3-unknown-payload",
+   "name": "Smart Dragon 3 | Unknown Payload",
+   "net": "2026-12-27T00:00:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-27T00:00:00Z",
+   "window_end": "2026-12-27T04:00:00Z",
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC"
+   },
+   "provider": {
+    "name": "China Rocket Co. Ltd.",
+    "abbrev": "CHNR"
+   },
+   "rocket": "Smart Dragon 3",
+   "mission": {
+    "name": "Unknown Payload",
+    "type": "Unknown",
+    "description": "Details TBD.",
+    "orbit": "Unknown",
+    "orbit_abbrev": "N/A"
+   },
+   "pad": {
+    "name": "Rizhao offshore launch location",
+    "location": "Haiyang Oriental Spaceport",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_thumbnail_20240925074607.jpeg",
    "image_credit": "CASC"
   },
   {
@@ -1092,41 +1127,6 @@
    "webcast_live": false,
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193657.jpeg",
-   "image_credit": null
-  },
-  {
-   "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
-   "slug": "electron-aspera",
-   "name": "Electron | Aspera",
-   "net": "2027-01-29T00:00:00Z",
-   "net_precision": "DAY",
-   "window_start": "2027-01-29T00:00:00Z",
-   "window_end": "2027-01-29T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
-   },
-   "rocket": "Electron",
-   "mission": {
-    "name": "Aspera",
-    "type": "Astrophysics",
-    "description": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "country": "New Zealand"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
    "image_credit": null
   }
  ]
