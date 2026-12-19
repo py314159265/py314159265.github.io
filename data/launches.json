@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-19T05:10:58Z",
+ "updated": "2026-12-19T12:04:54Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
    "slug": "falcon-9-block-5-amazon-leo-lf-04",
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "net": "2026-12-19T08:53:00Z",
+   "net": "2026-12-19T11:18:00Z",
    "net_precision": "MIN",
-   "window_start": "2026-12-19T08:53:00Z",
+   "window_start": "2026-12-19T08:54:00Z",
    "window_end": "2026-12-19T11:18:00Z",
    "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
+    "id": 6,
+    "name": "Launch in Flight",
+    "abbrev": "In Flight"
    },
    "provider": {
     "name": "SpaceX",
@@ -49,9 +49,9 @@
      "live": false
     },
     {
-     "url": "https://www.youtube.com/watch?v=XjiPXy16CPo",
-     "title": "GO! - SpaceX - Falcon 9 - Amazon LEO (LF-04) - SLC-40 - Cape Canaveral SFS - Space Affairs Live",
-     "publisher": "SPACE AFFAIRS",
+     "url": "https://www.youtube.com/watch?v=8aPGY741lMg",
+     "title": "SpaceX Amazon Leo (LF-04)",
+     "publisher": "The Space Devs",
      "type": "Unofficial Re-stream",
      "live": false
     }
@@ -95,6 +95,13 @@
      "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
      "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
      "publisher": "Arianespace",
+     "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
+     "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
+     "publisher": "European Space Agency, ESA",
      "type": "Official Webcast",
      "live": false
     },
@@ -403,14 +410,14 @@
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
    "slug": "long-march-4b-unknown-payload",
    "name": "Long March 4B | Unknown Payload",
-   "net": "2026-12-26T10:00:00Z",
+   "net": "2026-12-26T11:40:00Z",
    "net_precision": "HR",
-   "window_start": "2026-12-26T10:00:00Z",
-   "window_end": "2026-12-26T13:00:00Z",
+   "window_start": "2026-12-26T11:32:00Z",
+   "window_end": "2026-12-26T11:54:00Z",
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
    },
    "provider": {
     "name": "China Aerospace Science and Technology Corporation",
