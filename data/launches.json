@@ -1,64 +1,7 @@
 {
- "updated": "2026-12-19T21:17:28Z",
+ "updated": "2026-12-20T00:56:25Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
-  {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "slug": "ariane-62-metop-sg-b1",
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-20T00:36:00Z",
-   "net_precision": "MIN",
-   "window_start": "2026-12-20T00:36:00Z",
-   "window_end": "2026-12-20T00:36:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "Arianespace",
-    "abbrev": "ASA"
-   },
-   "rocket": "Ariane 62",
-   "mission": {
-    "name": "Metop-SG B1",
-    "type": "Earth Science",
-    "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-    "orbit": "Sun-Synchronous Orbit",
-    "orbit_abbrev": "SSO"
-   },
-   "pad": {
-    "name": "Ariane Launch Area 4",
-    "location": "Guiana Space Centre, French Guiana",
-    "country": "French Guiana"
-   },
-   "webcast_live": false,
-   "webcasts": [
-    {
-     "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
-     "title": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
-     "publisher": "Arianespace",
-     "type": "Official Webcast",
-     "live": false
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
-     "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
-     "publisher": "European Space Agency, ESA",
-     "type": "Official Webcast",
-     "live": false
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
-     "title": "Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
-     "publisher": "Arianespace",
-     "type": "Official Webcast",
-     "live": false
-    }
-   ],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
-   "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
-  },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
@@ -142,6 +85,13 @@
    "webcast_live": false,
    "webcasts": [
     {
+     "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4",
+     "title": "[4K] Watch Starship Flight 16 Launch and Booster Catch(?)",
+     "publisher": "Everyday Astronaut",
+     "type": "Unofficial Webcast",
+     "live": false
+    },
+    {
      "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
      "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
      "publisher": "NASASpaceflight",
@@ -149,10 +99,10 @@
      "live": false
     },
     {
-     "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI",
-     "title": "GO! - SpaceX - Starship - Flight 16 - Starlink 31-3 - Pad 2 - Starbase, TX - Space Affairs Live",
-     "publisher": "SPACE AFFAIRS",
-     "type": "Unofficial Re-stream",
+     "url": "https://www.youtube.com/watch?v=kzja17_1Lmc",
+     "title": "Watch Live: SpaceX Starship launch plus double catch planned",
+     "publisher": "Spaceflight Now",
+     "type": "Unofficial Webcast",
      "live": false
     }
    ],
@@ -228,6 +178,98 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
    "image_credit": "中国航天科工"
+  },
+  {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "slug": "ariane-62-metop-sg-b1",
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-22T00:36:00Z",
+   "net_precision": "MIN",
+   "window_start": "2026-12-22T00:36:00Z",
+   "window_end": "2026-12-22T00:36:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Arianespace",
+    "abbrev": "ASA"
+   },
+   "rocket": "Ariane 62",
+   "mission": {
+    "name": "Metop-SG B1",
+    "type": "Earth Science",
+    "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+    "orbit": "Sun-Synchronous Orbit",
+    "orbit_abbrev": "SSO"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 4",
+    "location": "Guiana Space Centre, French Guiana",
+    "country": "French Guiana"
+   },
+   "webcast_live": false,
+   "webcasts": [
+    {
+     "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
+     "title": "Report | Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
+     "publisher": "Arianespace",
+     "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
+     "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
+     "publisher": "European Space Agency, ESA",
+     "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
+     "title": "Postponed | Flight VA272 | Metop-SGB1 | Ariane 6 | Arianespace",
+     "publisher": "Arianespace",
+     "type": "Official Webcast",
+     "live": false
+    }
+   ],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+   "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
+  },
+  {
+   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+   "slug": "electron-loxd-loaded-loxsat-1",
+   "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+   "net": "2026-12-22T01:45:00Z",
+   "net_precision": "MIN",
+   "window_start": "2026-12-22T01:45:00Z",
+   "window_end": "2026-12-22T01:45:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Rocket Lab",
+    "abbrev": "RL"
+   },
+   "rocket": "Electron",
+   "mission": {
+    "name": "LOX'd & Loaded (LOXSAT 1)",
+    "type": "Technology",
+    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "country": "New Zealand"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+   "image_credit": null
   },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -457,6 +499,13 @@
      "publisher": "X",
      "type": "Official Webcast",
      "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=V8VS5QP2HAQ",
+     "title": "GO! - SpaceX - Falcon 9 - USSF-494 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
+     "publisher": "SPACE AFFAIRS",
+     "type": "Unofficial Re-stream",
+     "live": false
     }
    ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -496,41 +545,6 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
    "image_credit": "Unknown"
-  },
-  {
-   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-   "slug": "electron-loxsat-1",
-   "name": "Electron | LOXSAT 1",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "M",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
-   },
-   "rocket": "Electron",
-   "mission": {
-    "name": "LOXSAT 1",
-    "type": "Technology",
-    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "country": "New Zealand"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
   },
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -601,41 +615,6 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_12a__image_thumbnail_20251224005750.jpeg",
    "image_credit": "CASC"
-  },
-  {
-   "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
-   "slug": "mir-demo-flight",
-   "name": "Mir | Demo Flight",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Y",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "Agency for Defense Development",
-    "abbrev": "ADD"
-   },
-   "rocket": "Mir",
-   "mission": {
-    "name": "Demo Flight",
-    "type": "Test Flight",
-    "description": "Note: Launch vehicle name is provisional.\r\n\r\nFirst orbital full version launch of the South Korean military small satellite launch vehicle, after 2 sub-orbital tests of individual stages on 30 March and 30 December 2022, and 1 orbital test flight without the 2nd stage on 4 December 2023. Details TBD.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "ADD Offshore launch platform",
-    "location": "Sea Launch",
-    "country": "South Korea"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192440.png",
-   "image_credit": "Yonhap"
   },
   {
    "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -1126,6 +1105,41 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/astra_rocket_4_image_thumbnail_20250918165934.jpeg",
    "image_credit": "Astra Space"
+  },
+  {
+   "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
+   "slug": "epsilon-s-demo-flight",
+   "name": "Epsilon S | Demo Flight",
+   "net": "2027-02-01T03:30:00Z",
+   "net_precision": "MIN",
+   "window_start": "2027-02-01T03:30:00Z",
+   "window_end": "2027-02-01T08:00:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Japan Aerospace Exploration Agency",
+    "abbrev": "JAXA"
+   },
+   "rocket": "Epsilon S",
+   "mission": {
+    "name": "Demo Flight",
+    "type": "Test Flight",
+    "description": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
+    "orbit": "Sun-Synchronous Orbit",
+    "orbit_abbrev": "SSO"
+   },
+   "pad": {
+    "name": "Mu Center",
+    "location": "Uchinoura Space Center, Japan",
+    "country": "Japan"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193620.jpeg",
+   "image_credit": null
   }
  ]
 }
