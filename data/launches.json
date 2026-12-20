@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T00:56:25Z",
+ "updated": "2026-12-20T08:09:14Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-20T20:45:00Z",
-   "net_precision": "MIN",
+   "net": "2026-12-20T20:59:29Z",
+   "net_precision": "SEC",
    "window_start": "2026-12-20T20:45:00Z",
    "window_end": "2026-12-21T00:45:00Z",
    "status": {
