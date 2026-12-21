@@ -1,107 +1,15 @@
 {
- "updated": "2026-12-21T15:17:49Z",
+ "updated": "2026-12-21T23:01:14Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
-  {
-   "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-   "slug": "kuaizhou-11-unknown-payload",
-   "name": "Kuaizhou 11 | Unknown Payload",
-   "net": "2026-12-21T18:35:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-21T18:28:00Z",
-   "window_end": "2026-12-21T18:50:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "ExPace",
-    "abbrev": "EP"
-   },
-   "rocket": "Kuaizhou 11",
-   "mission": {
-    "name": "Unknown Payload",
-    "type": "Unknown",
-    "description": "Details TBD.",
-    "orbit": "Unknown",
-    "orbit_abbrev": "N/A"
-   },
-   "pad": {
-    "name": "Launch Area 95A",
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
-   "image_credit": "中国航天科工"
-  },
-  {
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "slug": "starship-starlink-group-31-3-starship-flight-16",
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-21T21:01:35Z",
-   "net_precision": "SEC",
-   "window_start": "2026-12-21T21:00:00Z",
-   "window_end": "2026-12-21T22:15:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Starship V3",
-   "mission": {
-    "name": "Starlink Group 31-3 (Starship Flight 16)",
-    "type": "Communications",
-    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Orbital Launch Pad 2",
-    "location": "SpaceX Starbase, TX, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [
-    {
-     "url": "https://www.youtube.com/watch?v=fMIxeBzASrA",
-     "title": "Watch Starship Flight 16 Launch and Booster Catch(?)",
-     "publisher": "Everyday Astronaut",
-     "type": "Unofficial Webcast",
-     "live": false
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
-     "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
-     "publisher": "NASASpaceflight",
-     "type": "Unofficial Webcast",
-     "live": false
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=7A95TdC6PCg",
-     "title": "Watch Live: SpaceX Starship launch plus double catch planned",
-     "publisher": "Spaceflight Now",
-     "type": "Unofficial Webcast",
-     "live": false
-    }
-   ],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
-   "image_credit": "SpaceX"
-  },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
    "slug": "ariane-62-metop-sg-b1",
    "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-22T00:36:00Z",
+   "net": "2026-12-23T00:36:00Z",
    "net_precision": "MIN",
-   "window_start": "2026-12-22T00:36:00Z",
-   "window_end": "2026-12-22T00:36:00Z",
+   "window_start": "2026-12-23T00:36:00Z",
+   "window_end": "2026-12-23T00:36:00Z",
    "status": {
     "id": 1,
     "name": "Go for Launch",
@@ -187,41 +95,6 @@
    "image_credit": null
   },
   {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "slug": "vega-c-iride-1",
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-23T09:44:25Z",
-   "net_precision": "SEC",
-   "window_start": "2026-12-23T09:44:25Z",
-   "window_end": "2026-12-23T09:44:25Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "Avio S.p.A",
-    "abbrev": "Avio"
-   },
-   "rocket": "Vega-C",
-   "mission": {
-    "name": "IRIDE 1",
-    "type": "Earth Science",
-    "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Ariane Launch Area 1 (ELV)",
-    "location": "Guiana Space Centre, French Guiana",
-    "country": "French Guiana"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
-   "image_credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin"
-  },
-  {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -305,6 +178,41 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193713.jpeg",
    "image_credit": null
+  },
+  {
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "slug": "vega-c-iride-1",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-26T09:44:25Z",
+   "net_precision": "SEC",
+   "window_start": "2026-12-26T09:44:25Z",
+   "window_end": "2026-12-26T09:44:25Z",
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC"
+   },
+   "provider": {
+    "name": "Avio S.p.A",
+    "abbrev": "Avio"
+   },
+   "rocket": "Vega-C",
+   "mission": {
+    "name": "IRIDE 1",
+    "type": "Earth Science",
+    "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 1 (ELV)",
+    "location": "Guiana Space Centre, French Guiana",
+    "country": "French Guiana"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
+   "image_credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin"
   },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -1140,6 +1048,76 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/firefly_alpha_l_image_thumbnail_20240605174157.jpeg",
    "image_credit": "Firefly Aerospace / Jack Beyer"
+  },
+  {
+   "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
+   "slug": "ariane-62-galileo-l15-foc-fm28-fm31",
+   "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
+   "net": "2027-02-28T00:00:00Z",
+   "net_precision": "M",
+   "window_start": "2027-02-28T00:00:00Z",
+   "window_end": "2027-02-28T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "Arianespace",
+    "abbrev": "ASA"
+   },
+   "rocket": "Ariane 62",
+   "mission": {
+    "name": "Galileo L15 (FOC FM28 & FM31)",
+    "type": "Navigation",
+    "description": "Payload consists of two satellites for Europe's Galileo navigation system.",
+    "orbit": "Medium Earth Orbit",
+    "orbit_abbrev": "MEO"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 4",
+    "location": "Guiana Space Centre, French Guiana",
+    "country": "French Guiana"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+   "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
+  },
+  {
+   "id": "3624047e-9891-420b-820f-7db4a7570383",
+   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-g",
+   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
+   "net": "2027-02-28T00:00:00Z",
+   "net_precision": "M",
+   "window_start": "2027-02-28T00:00:00Z",
+   "window_end": "2027-02-28T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "SpaceX",
+    "abbrev": "SpX"
+   },
+   "rocket": "Falcon 9 Block 5",
+   "mission": {
+    "name": "SDA Tranche 2 Transport Layer G",
+    "type": "Government/Top Secret",
+    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
+    "orbit": "Polar Orbit",
+    "orbit_abbrev": "PO"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "image_credit": "SpaceX"
   }
  ]
 }
