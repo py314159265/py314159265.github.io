@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:39:21Z",
+ "updated": "2026-12-21T15:17:49Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -41,8 +41,8 @@
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "slug": "starship-starlink-group-31-3-starship-flight-16",
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-21T21:00:00Z",
-   "net_precision": "MIN",
+   "net": "2026-12-21T21:01:35Z",
+   "net_precision": "SEC",
    "window_start": "2026-12-21T21:00:00Z",
    "window_end": "2026-12-21T22:15:00Z",
    "status": {
@@ -70,22 +70,22 @@
    "webcast_live": false,
    "webcasts": [
     {
-     "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4",
-     "title": "[SCRUBBED] Watch Starship Flight 16 Launch and Booster Catch(?)",
+     "url": "https://www.youtube.com/watch?v=fMIxeBzASrA",
+     "title": "Watch Starship Flight 16 Launch and Booster Catch(?)",
      "publisher": "Everyday Astronaut",
      "type": "Unofficial Webcast",
      "live": false
     },
     {
-     "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
-     "title": "[SCRUB] SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
+     "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk",
+     "title": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt 2",
      "publisher": "NASASpaceflight",
      "type": "Unofficial Webcast",
      "live": false
     },
     {
-     "url": "https://www.youtube.com/watch?v=kzja17_1Lmc",
-     "title": "SpaceX Starship Flight 16 launch scrubbed (Dec. 20, 2026)",
+     "url": "https://www.youtube.com/watch?v=7A95TdC6PCg",
+     "title": "Watch Live: SpaceX Starship launch plus double catch planned",
      "publisher": "Spaceflight Now",
      "type": "Unofficial Webcast",
      "live": false
