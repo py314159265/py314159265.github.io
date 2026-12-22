@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:01:14Z",
+ "updated": "2026-12-22T06:43:18Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -180,6 +180,41 @@
    "image_credit": null
   },
   {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "slug": "electron-blacksky-gen-3-7",
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-26T05:15:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-26T05:15:00Z",
+   "window_end": "2026-12-26T15:00:00Z",
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC"
+   },
+   "provider": {
+    "name": "Rocket Lab",
+    "abbrev": "RL"
+   },
+   "rocket": "Electron",
+   "mission": {
+    "name": "BlackSky Gen-3 7",
+    "type": "Earth Science",
+    "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "country": "New Zealand"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+   "image_credit": null
+  },
+  {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "slug": "vega-c-iride-1",
    "name": "Vega-C | IRIDE 1",
@@ -251,16 +286,16 @@
   },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-   "slug": "smart-dragon-3-unknown-payload",
-   "name": "Smart Dragon 3 | Unknown Payload",
-   "net": "2026-12-27T00:00:00Z",
+   "slug": "smart-dragon-3-geely-constellation-group-07",
+   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+   "net": "2026-12-27T00:50:00Z",
    "net_precision": "HR",
-   "window_start": "2026-12-27T00:00:00Z",
-   "window_end": "2026-12-27T04:00:00Z",
+   "window_start": "2026-12-27T00:41:00Z",
+   "window_end": "2026-12-27T01:02:00Z",
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
    },
    "provider": {
     "name": "China Rocket Co. Ltd.",
@@ -268,14 +303,14 @@
    },
    "rocket": "Smart Dragon 3",
    "mission": {
-    "name": "Unknown Payload",
-    "type": "Unknown",
-    "description": "Details TBD.",
-    "orbit": "Unknown",
-    "orbit_abbrev": "N/A"
+    "name": "Geely Constellation Group 07?",
+    "type": "Communications",
+    "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
    },
    "pad": {
-    "name": "Rizhao offshore launch location",
+    "name": "Haiyang offshore launch location",
     "location": "Haiyang Oriental Spaceport",
     "country": "China"
    },
@@ -418,41 +453,6 @@
    ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "image_credit": "SpaceX"
-  },
-  {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "slug": "electron-blacksky-gen-3-7",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Q4",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
-   },
-   "rocket": "Electron",
-   "mission": {
-    "name": "BlackSky Gen-3 7",
-    "type": "Earth Science",
-    "description": "BlackSky Gen-3 Earth-imaging satellites",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "country": "New Zealand"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
   },
   {
    "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
@@ -1050,6 +1050,41 @@
    "image_credit": "Firefly Aerospace / Jack Beyer"
   },
   {
+   "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+   "slug": "h3-22-jsdf-sda-satellite",
+   "name": "H3-22 | JSDF SDA satellite",
+   "net": "2027-02-27T06:50:00Z",
+   "net_precision": "MIN",
+   "window_start": "2027-02-27T06:50:00Z",
+   "window_end": "2027-02-27T08:30:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Mitsubishi Heavy Industries",
+    "abbrev": "MHI"
+   },
+   "rocket": "H3-22",
+   "mission": {
+    "name": "JSDF SDA satellite",
+    "type": "Government/Top Secret",
+    "description": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
+    "orbit": "Geostationary Transfer Orbit",
+    "orbit_abbrev": "GTO"
+   },
+   "pad": {
+    "name": "Yoshinobu Launch Complex LP-2",
+    "location": "Tanegashima Space Center, Japan",
+    "country": "Japan"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_thumbnail_20251028183835.jpeg",
+   "image_credit": "JAXA"
+  },
+  {
    "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
    "slug": "ariane-62-galileo-l15-foc-fm28-fm31",
    "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
@@ -1083,41 +1118,6 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
    "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
-  },
-  {
-   "id": "3624047e-9891-420b-820f-7db4a7570383",
-   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-g",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
-   "net": "2027-02-28T00:00:00Z",
-   "net_precision": "M",
-   "window_start": "2027-02-28T00:00:00Z",
-   "window_end": "2027-02-28T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "SDA Tranche 2 Transport Layer G",
-    "type": "Government/Top Secret",
-    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-    "orbit": "Polar Orbit",
-    "orbit_abbrev": "PO"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "image_credit": "SpaceX"
   }
  ]
 }
