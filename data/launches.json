@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T11:28:25Z",
+ "updated": "2026-12-23T18:59:08Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-23T20:02:00Z",
-   "net_precision": "MIN",
+   "net": "2026-12-23T22:49:25Z",
+   "net_precision": "SEC",
    "window_start": "2026-12-23T20:02:00Z",
    "window_end": "2026-12-24T00:02:00Z",
    "status": {
@@ -35,6 +35,13 @@
    "webcast_live": false,
    "webcasts": [
     {
+     "url": "https://www.youtube.com/watch?v=Rz3I3dsrDwM",
+     "title": "SpaceX Starlink Group 15-21",
+     "publisher": "The Space Devs",
+     "type": "Unofficial Re-stream",
+     "live": false
+    },
+    {
      "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
      "title": "Starlink Mission",
      "publisher": "SpaceX",
@@ -42,10 +49,10 @@
      "live": false
     },
     {
-     "url": "https://www.youtube.com/watch?v=z9uME3O2xHk",
-     "title": "GO! - SpaceX - Falcon 9 - Starlink 15-21 - SLC-4E - Vandenberg SFB, CA - Space Affairs Live",
-     "publisher": "SPACE AFFAIRS",
-     "type": "Unofficial Re-stream",
+     "url": "https://www.youtube.com/watch?v=tPTZZkW_K4Y",
+     "title": "SpaceX Falcon 9 rocket launches from California with 27 Starlink satellites",
+     "publisher": "Spaceflight Now",
+     "type": "Unofficial Webcast",
      "live": false
     }
    ],
@@ -243,39 +250,47 @@
    "image_credit": "SpaceX"
   },
   {
-   "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
-   "slug": "long-march-12-satnet-leo-group-tbd",
-   "name": "Long March 12 | SatNet LEO Group TBD?",
-   "net": "2026-12-28T20:00:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-28T20:00:00Z",
-   "window_end": "2026-12-28T23:00:00Z",
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "slug": "vega-c-iride-1",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-28T09:44:25Z",
+   "net_precision": "SEC",
+   "window_start": "2026-12-28T09:44:25Z",
+   "window_end": "2026-12-28T09:44:25Z",
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
    },
    "provider": {
-    "name": "China Aerospace Science and Technology Corporation",
-    "abbrev": "CASC"
+    "name": "Avio S.p.A",
+    "abbrev": "Avio"
    },
-   "rocket": "Long March 12",
+   "rocket": "Vega-C",
    "mission": {
-    "name": "SatNet LEO Group TBD?",
-    "type": "Communications",
-    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+    "name": "IRIDE 1",
+    "type": "Earth Science",
+    "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
     "orbit": "Low Earth Orbit",
     "orbit_abbrev": "LEO"
    },
    "pad": {
-    "name": "Commercial LC-2",
-    "location": "Wenchang Space Launch Site, People's Republic of China",
-    "country": "China"
+    "name": "Ariane Launch Area 1 (ELV)",
+    "location": "Guiana Space Centre, French Guiana",
+    "country": "French Guiana"
    },
    "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
-   "image_credit": "Unknown"
+   "webcasts": [
+    {
+     "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
+     "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
+     "publisher": "European Space Agency, ESA",
+     "type": "Official Webcast",
+     "live": false
+    }
+   ],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
+   "image_credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin"
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -328,9 +343,9 @@
    "image_credit": "SpaceX"
   },
   {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "slug": "vega-c-iride-1",
-   "name": "Vega-C | IRIDE 1",
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
    "net": "2026-12-31T00:00:00Z",
    "net_precision": "M",
    "window_start": "2026-12-31T00:00:00Z",
@@ -341,61 +356,26 @@
     "abbrev": "TBD"
    },
    "provider": {
-    "name": "Avio S.p.A",
-    "abbrev": "Avio"
+    "name": "Russian Space Forces",
+    "abbrev": "VKS"
    },
-   "rocket": "Vega-C",
+   "rocket": "Soyuz 2.1b Fregat",
    "mission": {
-    "name": "IRIDE 1",
-    "type": "Earth Science",
-    "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
+    "name": "Kosmos (EKS 7/Tundra 7?)",
+    "type": "Government/Top Secret",
+    "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+    "orbit": "Elliptical Orbit",
+    "orbit_abbrev": "Elliptical"
    },
    "pad": {
-    "name": "Ariane Launch Area 1 (ELV)",
-    "location": "Guiana Space Centre, French Guiana",
-    "country": "French Guiana"
+    "name": "Unknown Pad",
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "country": "Russia"
    },
    "webcast_live": false,
    "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
-   "image_credit": "ESA/CNES/Arianespace/Optique vidéo du CSG–S. Martin"
-  },
-  {
-   "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-   "slug": "long-march-12a-flight-2",
-   "name": "Long March 12A | Flight 2",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "Y",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "China Aerospace Science and Technology Corporation",
-    "abbrev": "CASC"
-   },
-   "rocket": "Long March 12A",
-   "mission": {
-    "name": "Flight 2",
-    "type": "Test Flight",
-    "description": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Long March 12 series Pad",
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_12a__image_thumbnail_20251224005750.jpeg",
-   "image_credit": "CASC"
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+   "image_credit": "Roscosmos"
   },
   {
    "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -466,6 +446,41 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_thumbnail_20261120032630.jpeg",
    "image_credit": "JAXA"
+  },
+  {
+   "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+   "slug": "long-march-12-satnet-leo-group-tbd",
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "net": "2027-01-16T14:00:00Z",
+   "net_precision": "HR",
+   "window_start": "2027-01-16T14:00:00Z",
+   "window_end": "2027-01-16T18:00:00Z",
+   "status": {
+    "id": 8,
+    "name": "To Be Confirmed",
+    "abbrev": "TBC"
+   },
+   "provider": {
+    "name": "China Aerospace Science and Technology Corporation",
+    "abbrev": "CASC"
+   },
+   "rocket": "Long March 12",
+   "mission": {
+    "name": "SatNet LEO Group TBD?",
+    "type": "Communications",
+    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Commercial LC-2",
+    "location": "Wenchang Space Launch Site, People's Republic of China",
+    "country": "China"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
+   "image_credit": "Unknown"
   },
   {
    "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
