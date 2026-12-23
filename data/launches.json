@@ -1,42 +1,7 @@
 {
- "updated": "2026-12-22T21:27:45Z",
+ "updated": "2026-12-23T02:19:36Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
-  {
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-22T21:00:00Z",
-   "net_precision": "DAY",
-   "window_start": "2026-12-22T21:00:00Z",
-   "window_end": "2026-12-23T09:00:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "Russian Space Forces",
-    "abbrev": "VKS"
-   },
-   "rocket": "Soyuz 2.1b Fregat",
-   "mission": {
-    "name": "Kosmos (EKS 7/Tundra 7?)",
-    "type": "Government/Top Secret",
-    "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-    "orbit": "Elliptical Orbit",
-    "orbit_abbrev": "Elliptical"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "country": "Russia"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-   "image_credit": "Roscosmos"
-  },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "slug": "electron-loxd-loaded-loxsat-1",
@@ -1126,6 +1091,41 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_thumbnail_20251028183835.jpeg",
    "image_credit": "JAXA"
+  },
+  {
+   "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
+   "slug": "ariane-62-galileo-l15-foc-fm28-fm31",
+   "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
+   "net": "2027-02-28T00:00:00Z",
+   "net_precision": "M",
+   "window_start": "2027-02-28T00:00:00Z",
+   "window_end": "2027-02-28T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "Arianespace",
+    "abbrev": "ASA"
+   },
+   "rocket": "Ariane 62",
+   "mission": {
+    "name": "Galileo L15 (FOC FM28 & FM31)",
+    "type": "Navigation",
+    "description": "Payload consists of two satellites for Europe's Galileo navigation system.",
+    "orbit": "Medium Earth Orbit",
+    "orbit_abbrev": "MEO"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 4",
+    "location": "Guiana Space Centre, French Guiana",
+    "country": "French Guiana"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+   "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
   }
  ]
 }
