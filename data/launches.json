@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:16:06Z",
+ "updated": "2026-12-24T22:53:38Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
@@ -36,41 +36,6 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
    "image_credit": "CASC"
-  },
-  {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "slug": "electron-blacksky-gen-3-7",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-26T12:45:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-26T12:45:00Z",
-   "window_end": "2026-12-26T15:00:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
-   },
-   "rocket": "Electron",
-   "mission": {
-    "name": "BlackSky Gen-3 7",
-    "type": "Earth Science",
-    "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "country": "New Zealand"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -141,6 +106,41 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_thumbnail_20240925074607.jpeg",
    "image_credit": "CASC"
+  },
+  {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "slug": "electron-blacksky-gen-3-7",
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-27T12:15:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-27T12:15:00Z",
+   "window_end": "2026-12-27T15:00:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Rocket Lab",
+    "abbrev": "RL"
+   },
+   "rocket": "Electron",
+   "mission": {
+    "name": "BlackSky Gen-3 7",
+    "type": "Earth Science",
+    "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "country": "New Zealand"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+   "image_credit": null
   },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -243,13 +243,48 @@
    "image_credit": "SpaceX"
   },
   {
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-31T00:00:00Z",
+   "net_precision": "M",
+   "window_start": "2026-12-31T00:00:00Z",
+   "window_end": "2026-12-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "Russian Space Forces",
+    "abbrev": "VKS"
+   },
+   "rocket": "Soyuz 2.1b Fregat",
+   "mission": {
+    "name": "Kosmos (EKS 7/Tundra 7?)",
+    "type": "Government/Top Secret",
+    "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+    "orbit": "Elliptical Orbit",
+    "orbit_abbrev": "Elliptical"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "country": "Russia"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+   "image_credit": "Roscosmos"
+  },
+  {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "slug": "falcon-9-block-5-starlink-group-15-19",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "net": "2026-12-30T18:21:00Z",
+   "net": "2027-01-02T17:38:00Z",
    "net_precision": "MIN",
-   "window_start": "2026-12-30T18:21:00Z",
-   "window_end": "2026-12-30T22:21:00Z",
+   "window_start": "2027-01-02T17:38:00Z",
+   "window_end": "2027-01-02T21:38:00Z",
    "status": {
     "id": 1,
     "name": "Go for Launch",
@@ -297,76 +332,6 @@
     }
    ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-   "image_credit": "SpaceX"
-  },
-  {
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-31T00:00:00Z",
-   "net_precision": "M",
-   "window_start": "2026-12-31T00:00:00Z",
-   "window_end": "2026-12-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "Russian Space Forces",
-    "abbrev": "VKS"
-   },
-   "rocket": "Soyuz 2.1b Fregat",
-   "mission": {
-    "name": "Kosmos (EKS 7/Tundra 7?)",
-    "type": "Government/Top Secret",
-    "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-    "orbit": "Elliptical Orbit",
-    "orbit_abbrev": "Elliptical"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "country": "Russia"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-   "image_credit": "Roscosmos"
-  },
-  {
-   "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-   "slug": "falcon-9-block-5-nrol-195",
-   "name": "Falcon 9 Block 5 | NROL-195",
-   "net": "2027-01-03T08:50:00Z",
-   "net_precision": "MIN",
-   "window_start": "2027-01-03T08:50:00Z",
-   "window_end": "2027-01-03T12:50:00Z",
-   "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "NROL-195",
-    "type": "Government/Top Secret",
-    "description": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
    "image_credit": "SpaceX"
   },
   {
@@ -704,6 +669,41 @@
    "webcast_live": false,
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192522.jpeg",
+   "image_credit": "SpaceX"
+  },
+  {
+   "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+   "slug": "falcon-9-block-5-nrol-195",
+   "name": "Falcon 9 Block 5 | NROL-195",
+   "net": "2027-01-31T00:00:00Z",
+   "net_precision": "M",
+   "window_start": "2027-01-31T00:00:00Z",
+   "window_end": "2027-01-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "SpaceX",
+    "abbrev": "SpX"
+   },
+   "rocket": "Falcon 9 Block 5",
+   "mission": {
+    "name": "NROL-195",
+    "type": "Government/Top Secret",
+    "description": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
    "image_credit": "SpaceX"
   },
   {
