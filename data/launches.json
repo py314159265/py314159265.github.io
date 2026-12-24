@@ -1,64 +1,7 @@
 {
- "updated": "2026-12-23T18:59:08Z",
+ "updated": "2026-12-24T00:21:04Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
-  {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "slug": "falcon-9-block-5-starlink-group-15-21",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-23T22:49:25Z",
-   "net_precision": "SEC",
-   "window_start": "2026-12-23T20:02:00Z",
-   "window_end": "2026-12-24T00:02:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "Starlink Group 15-21",
-    "type": "Communications",
-    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [
-    {
-     "url": "https://www.youtube.com/watch?v=Rz3I3dsrDwM",
-     "title": "SpaceX Starlink Group 15-21",
-     "publisher": "The Space Devs",
-     "type": "Unofficial Re-stream",
-     "live": false
-    },
-    {
-     "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
-     "title": "Starlink Mission",
-     "publisher": "SpaceX",
-     "type": "Official Webcast",
-     "live": false
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=tPTZZkW_K4Y",
-     "title": "SpaceX Falcon 9 rocket launches from California with 27 Starlink satellites",
-     "publisher": "Spaceflight Now",
-     "type": "Unofficial Webcast",
-     "live": false
-    }
-   ],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-   "image_credit": "SpaceX"
-  },
   {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
    "slug": "long-march-2c-unknown-payload",
@@ -95,39 +38,39 @@
    "image_credit": null
   },
   {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "slug": "electron-blacksky-gen-3-7",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-26T05:15:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-26T05:15:00Z",
-   "window_end": "2026-12-26T15:00:00Z",
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "slug": "falcon-9-block-5-starlink-group-15-21",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "net": "2026-12-24T19:47:00Z",
+   "net_precision": "MIN",
+   "window_start": "2026-12-24T19:47:00Z",
+   "window_end": "2026-12-24T23:47:00Z",
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
    },
    "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
+    "name": "SpaceX",
+    "abbrev": "SpX"
    },
-   "rocket": "Electron",
+   "rocket": "Falcon 9 Block 5",
    "mission": {
-    "name": "BlackSky Gen-3 7",
-    "type": "Earth Science",
-    "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "name": "Starlink Group 15-21",
+    "type": "Communications",
+    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
     "orbit": "Low Earth Orbit",
     "orbit_abbrev": "LEO"
    },
    "pad": {
-    "name": "Unknown Pad",
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "country": "New Zealand"
+    "name": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA",
+    "country": "United States of America"
    },
    "webcast_live": false,
    "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+   "image_credit": "SpaceX"
   },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -163,6 +106,41 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
    "image_credit": "CASC"
+  },
+  {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "slug": "electron-blacksky-gen-3-7",
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-26T12:45:00Z",
+   "net_precision": "HR",
+   "window_start": "2026-12-26T12:45:00Z",
+   "window_end": "2026-12-26T15:00:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "Rocket Lab",
+    "abbrev": "RL"
+   },
+   "rocket": "Electron",
+   "mission": {
+    "name": "BlackSky Gen-3 7",
+    "type": "Earth Science",
+    "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "country": "New Zealand"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+   "image_credit": null
   },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
