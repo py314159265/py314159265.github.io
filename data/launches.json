@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26T13:00:43Z",
+ "updated": "2026-12-26T18:51:50Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T20:00:00Z",
+   "net": "2026-12-26T20:07:45Z",
    "net_precision": "SEC",
    "window_start": "2026-12-26T19:18:00Z",
    "window_end": "2026-12-26T23:18:00Z",
@@ -582,41 +582,6 @@
    "image_credit": "SpaceX"
   },
   {
-   "id": "de3d5d91-f115-4a86-b923-203a91a08735",
-   "slug": "falcon-9-block-5-axiom-space-mission-5",
-   "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
-   "net": "2027-01-31T00:00:00Z",
-   "net_precision": "M",
-   "window_start": "2027-01-31T00:00:00Z",
-   "window_end": "2027-01-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "Axiom Space Mission 5",
-    "type": "Tourism",
-    "description": "This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Space Launch Complex 40",
-    "location": "Cape Canaveral SFS, FL, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192522.jpeg",
-   "image_credit": "SpaceX"
-  },
-  {
    "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
    "slug": "falcon-9-block-5-nrol-195",
    "name": "Falcon 9 Block 5 | NROL-195",
@@ -649,76 +614,6 @@
    "webcast_live": false,
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
-   "image_credit": "SpaceX"
-  },
-  {
-   "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
-   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-c",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
-   "net": "2027-01-31T00:00:00Z",
-   "net_precision": "M",
-   "window_start": "2027-01-31T00:00:00Z",
-   "window_end": "2027-01-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "SDA Tranche 2 Transport Layer C",
-    "type": "Government/Top Secret",
-    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-    "orbit": "Polar Orbit",
-    "orbit_abbrev": "PO"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Cape Canaveral SFS, FL, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "image_credit": "SpaceX"
-  },
-  {
-   "id": "5276b922-e440-466b-9b19-5851a2d67e75",
-   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-f",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
-   "net": "2027-01-31T00:00:00Z",
-   "net_precision": "M",
-   "window_start": "2027-01-31T00:00:00Z",
-   "window_end": "2027-01-31T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "SDA Tranche 2 Transport Layer F",
-    "type": "Government/Top Secret",
-    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-    "orbit": "Polar Orbit",
-    "orbit_abbrev": "PO"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "image_credit": "SpaceX"
   },
   {
@@ -967,41 +862,6 @@
    "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
   },
   {
-   "id": "3624047e-9891-420b-820f-7db4a7570383",
-   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-g",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
-   "net": "2027-02-28T00:00:00Z",
-   "net_precision": "M",
-   "window_start": "2027-02-28T00:00:00Z",
-   "window_end": "2027-02-28T00:00:00Z",
-   "status": {
-    "id": 2,
-    "name": "To Be Determined",
-    "abbrev": "TBD"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "SDA Tranche 2 Transport Layer G",
-    "type": "Government/Top Secret",
-    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-    "orbit": "Polar Orbit",
-    "orbit_abbrev": "PO"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "image_credit": "SpaceX"
-  },
-  {
    "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
    "slug": "falcon-9-block-5-sicral-3a",
    "name": "Falcon 9 Block 5 | SICRAL 3A",
@@ -1140,6 +1000,146 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/new_glenn_on_lc_image_thumbnail_20240313170027.jpeg",
    "image_credit": "Blue Origin"
+  },
+  {
+   "id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
+   "slug": "ariane-62-block-2-plato",
+   "name": "Ariane 62 Block 2 | PLATO",
+   "net": "2027-03-31T00:00:00Z",
+   "net_precision": "M",
+   "window_start": "2027-03-31T00:00:00Z",
+   "window_end": "2027-03-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "Arianespace",
+    "abbrev": "ASA"
+   },
+   "rocket": "Ariane 62 Block 2",
+   "mission": {
+    "name": "PLATO",
+    "type": "Astrophysics",
+    "description": "Plato, for PLAnetary Transits and Oscillations of stars, is a European Space Agency (ESA) mission with 26 cameras to study terrestrial exoplanets in orbits up to the habitable zone of Sun-like stars. Its goal is to measure the sizes of exoplanets and discover exomoons and rings around them, as well as characterise planets' host stars by studying tiny light variations in the starlight it receives.",
+    "orbit": "Sun-Earth L2",
+    "orbit_abbrev": "L2"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 4",
+    "location": "Guiana Space Centre, French Guiana",
+    "country": "French Guiana"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+   "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
+  },
+  {
+   "id": "a5556e79-a01f-48c6-b822-69bbadb4460d",
+   "slug": "falcon-9-block-5-crew-14",
+   "name": "Falcon 9 Block 5 | Crew-14",
+   "net": "2027-03-31T00:00:00Z",
+   "net_precision": "M",
+   "window_start": "2027-03-31T00:00:00Z",
+   "window_end": "2027-03-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "SpaceX",
+    "abbrev": "SpX"
+   },
+   "rocket": "Falcon 9 Block 5",
+   "mission": {
+    "name": "Crew-14",
+    "type": "Human Exploration",
+    "description": "SpaceX Crew-14 is the fourteenth crewed operational flight of a Crew Dragon spacecraft to the International Space Station as part of NASA's Commercial Crew Program.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Space Launch Complex 40",
+    "location": "Cape Canaveral SFS, FL, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192609.jpeg",
+   "image_credit": "SpaceX"
+  },
+  {
+   "id": "0c69c87a-a253-4cdd-b83f-f434ff0f666b",
+   "slug": "soyuz-21a-soyuz-ms-30",
+   "name": "Soyuz 2.1a | Soyuz MS-30",
+   "net": "2027-03-31T00:00:00Z",
+   "net_precision": "M",
+   "window_start": "2027-03-31T00:00:00Z",
+   "window_end": "2027-03-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "Russian Federal Space Agency (ROSCOSMOS)",
+    "abbrev": "RFSA"
+   },
+   "rocket": "Soyuz 2.1a",
+   "mission": {
+    "name": "Soyuz MS-30",
+    "type": "Human Exploration",
+    "description": "Soyuz MS-30 will carry two cosmonauts and one astronaut to the International Space Station aboard the Soyuz spacecraft from the Baikonur Cosmodrome in Kazakhstan. The crew consists of Roscosmos cosmonauts Dmitri Petelin and Konstantin Borisov, as well as NASA astronaut Deniz Burnham.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "31/6",
+    "location": "Baikonur Cosmodrome, Republic of Kazakhstan",
+    "country": "Kazakhstan"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193857.jpeg",
+   "image_credit": null
+  },
+  {
+   "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
+   "slug": "ariane-62-galileo-l16-foc-fm29-fm30",
+   "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
+   "net": "2027-03-31T00:00:00Z",
+   "net_precision": "Q1",
+   "window_start": "2027-03-31T00:00:00Z",
+   "window_end": "2027-03-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "Arianespace",
+    "abbrev": "ASA"
+   },
+   "rocket": "Ariane 62",
+   "mission": {
+    "name": "Galileo L16 (FOC FM29 & FM30)",
+    "type": "Navigation",
+    "description": "Payload consists of two satellites for Europe's Galileo navigation system.",
+    "orbit": "Medium Earth Orbit",
+    "orbit_abbrev": "MEO"
+   },
+   "pad": {
+    "name": "Ariane Launch Area 4",
+    "location": "Guiana Space Centre, French Guiana",
+    "country": "French Guiana"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+   "image_credit": "ESA/CNES/Arianespace/ArianeGroup/Optique vidéo du CSG–S. Martin"
   }
  ]
 }
