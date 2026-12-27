@@ -1,42 +1,7 @@
 {
- "updated": "2026-12-27T13:14:58Z",
+ "updated": "2026-12-27T18:52:11Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
-  {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "slug": "electron-blacksky-gen-3-7",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-27T12:45:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-27T12:15:00Z",
-   "window_end": "2026-12-27T15:00:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "Rocket Lab",
-    "abbrev": "RL"
-   },
-   "rocket": "Electron",
-   "mission": {
-    "name": "BlackSky Gen-3 7",
-    "type": "Earth Science",
-    "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Unknown Pad",
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "country": "New Zealand"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "image_credit": null
-  },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "slug": "vega-c-iride-1",
@@ -1118,6 +1083,41 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eris_on_the_lau_image_thumbnail_20250227073032.jpeg",
    "image_credit": "Gilmour Space"
+  },
+  {
+   "id": "9bfa0324-db74-444f-8dc3-1c7d373ca659",
+   "slug": "falcon-9-block-5-5x-astranis-microgeo",
+   "name": "Falcon 9 Block 5 | 5x Astranis MicroGEO",
+   "net": "2027-03-31T00:00:00Z",
+   "net_precision": "Q1",
+   "window_start": "2027-03-31T00:00:00Z",
+   "window_end": "2027-03-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "SpaceX",
+    "abbrev": "SpX"
+   },
+   "rocket": "Falcon 9 Block 5",
+   "mission": {
+    "name": "5x Astranis MicroGEO",
+    "type": "Communications",
+    "description": "Five Astranis MicroGEO communications satellite to be inserted in a custom geostationary orbit, from where they conduct on-orbit maneuvers to reach their individual slots.\r\n\r\nThe 5 satellites include:\r\n\r\n* Apco 1 & Apco 2 (Mexico)\r\n\r\n* Thaicom-9 (Thailand)\r\n\r\n* 1x for Chunghwa Telecom (Taiwan)\r\n\r\n* 1x for MB Group (Oman)",
+    "orbit": "Geostationary Transfer Orbit",
+    "orbit_abbrev": "GTO"
+   },
+   "pad": {
+    "name": "Unknown Pad",
+    "location": "Cape Canaveral SFS, FL, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241221043404.jpeg",
+   "image_credit": "SpaceX"
   }
  ]
 }
