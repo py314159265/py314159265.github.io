@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T05:43:49Z",
+ "updated": "2026-12-27T13:14:58Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
    "slug": "electron-blacksky-gen-3-7",
    "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-27T12:15:00Z",
+   "net": "2026-12-27T12:45:00Z",
    "net_precision": "HR",
    "window_start": "2026-12-27T12:15:00Z",
    "window_end": "2026-12-27T15:00:00Z",
