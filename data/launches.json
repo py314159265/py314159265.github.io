@@ -1,42 +1,7 @@
 {
- "updated": "2026-12-26T23:39:50Z",
+ "updated": "2026-12-27T05:43:49Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
-  {
-   "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-   "slug": "smart-dragon-3-geely-constellation-group-07",
-   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-   "net": "2026-12-27T00:50:00Z",
-   "net_precision": "HR",
-   "window_start": "2026-12-27T00:41:00Z",
-   "window_end": "2026-12-27T01:02:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "China Rocket Co. Ltd.",
-    "abbrev": "CHNR"
-   },
-   "rocket": "Smart Dragon 3",
-   "mission": {
-    "name": "Geely Constellation Group 07?",
-    "type": "Communications",
-    "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Haiyang offshore launch location",
-    "location": "Haiyang Oriental Spaceport",
-    "country": "China"
-   },
-   "webcast_live": false,
-   "webcasts": [],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_thumbnail_20240925074607.jpeg",
-   "image_credit": "CASC"
-  },
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
    "slug": "electron-blacksky-gen-3-7",
@@ -108,6 +73,13 @@
      "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
      "title": "IRIDE satellite launch on Vega-C (Official broadcast)",
      "publisher": "European Space Agency, ESA",
+     "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
+     "title": "Vega C | Flight VV31 | IRIDE Nimbus SAR | Avio",
+     "publisher": "Avio SpA",
      "type": "Official Webcast",
      "live": false
     }
@@ -1111,6 +1083,41 @@
    "webcasts": [],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
    "image_credit": null
+  },
+  {
+   "id": "304b8810-9c89-47ee-a21a-05559fcf14af",
+   "slug": "eris-1-flight-two",
+   "name": "Eris-1 | Flight Two",
+   "net": "2027-03-31T00:00:00Z",
+   "net_precision": "Q1",
+   "window_start": "2027-03-31T00:00:00Z",
+   "window_end": "2027-03-31T00:00:00Z",
+   "status": {
+    "id": 2,
+    "name": "To Be Determined",
+    "abbrev": "TBD"
+   },
+   "provider": {
+    "name": "Gilmour Space Technologies",
+    "abbrev": "GST"
+   },
+   "rocket": "Eris Block 1",
+   "mission": {
+    "name": "Flight Two",
+    "type": "Test Flight",
+    "description": "Second test flight of Gilmour Space's orbital launch vehicle Eris.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Eris Pad",
+    "location": "Bowen Orbital Spaceport",
+    "country": "Australia"
+   },
+   "webcast_live": false,
+   "webcasts": [],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/eris_on_the_lau_image_thumbnail_20250227073032.jpeg",
+   "image_credit": "Gilmour Space"
   }
  ]
 }
