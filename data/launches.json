@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T02:57:10Z",
+ "updated": "2026-12-29T12:32:09Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "slug": "falcon-9-block-5-ussf-494",
    "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-30T01:20:00Z",
-   "net_precision": "MIN",
+   "net": "2026-12-30T01:28:11Z",
+   "net_precision": "SEC",
    "window_start": "2026-12-30T01:20:00Z",
    "window_end": "2026-12-30T05:20:00Z",
    "status": {
