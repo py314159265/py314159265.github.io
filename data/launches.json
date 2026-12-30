@@ -1,64 +1,7 @@
 {
- "updated": "2026-12-29T21:12:26Z",
+ "updated": "2026-12-30T02:41:29Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
-  {
-   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "slug": "falcon-9-block-5-ussf-494",
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-30T01:28:11Z",
-   "net_precision": "SEC",
-   "window_start": "2026-12-30T01:20:00Z",
-   "window_end": "2026-12-30T05:20:00Z",
-   "status": {
-    "id": 1,
-    "name": "Go for Launch",
-    "abbrev": "Go"
-   },
-   "provider": {
-    "name": "SpaceX",
-    "abbrev": "SpX"
-   },
-   "rocket": "Falcon 9 Block 5",
-   "mission": {
-    "name": "USSF-494",
-    "type": "Government/Top Secret",
-    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-    "orbit": "Low Earth Orbit",
-    "orbit_abbrev": "LEO"
-   },
-   "pad": {
-    "name": "Space Launch Complex 4E",
-    "location": "Vandenberg SFB, CA, USA",
-    "country": "United States of America"
-   },
-   "webcast_live": false,
-   "webcasts": [
-    {
-     "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
-     "title": "USSF-494 Mission",
-     "publisher": "SpaceX",
-     "type": "Official Webcast",
-     "live": false
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=kHD2ATjdk3g",
-     "title": "SpaceX Falcon 9 rocket launches from California on secretive mission for U.S. Space Force",
-     "publisher": "Spaceflight Now",
-     "type": "Unofficial Webcast",
-     "live": false
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=uIQvVStUl_k",
-     "title": "SpaceX USSF-494",
-     "publisher": "The Space Devs",
-     "type": "Unofficial Re-stream",
-     "live": false
-    }
-   ],
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-   "image_credit": "SpaceX"
-  },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "slug": "falcon-9-block-5-starlink-group-15-19",
@@ -107,6 +50,63 @@
     }
    ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+   "image_credit": "SpaceX"
+  },
+  {
+   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+   "slug": "falcon-9-block-5-ussf-494",
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2027-01-04T00:11:00Z",
+   "net_precision": "MIN",
+   "window_start": "2027-01-04T00:11:00Z",
+   "window_end": "2027-01-04T04:11:00Z",
+   "status": {
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
+   },
+   "provider": {
+    "name": "SpaceX",
+    "abbrev": "SpX"
+   },
+   "rocket": "Falcon 9 Block 5",
+   "mission": {
+    "name": "USSF-494",
+    "type": "Government/Top Secret",
+    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+    "orbit": "Low Earth Orbit",
+    "orbit_abbrev": "LEO"
+   },
+   "pad": {
+    "name": "Space Launch Complex 4E",
+    "location": "Vandenberg SFB, CA, USA",
+    "country": "United States of America"
+   },
+   "webcast_live": false,
+   "webcasts": [
+    {
+     "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
+     "title": "USSF-494 Mission",
+     "publisher": "SpaceX",
+     "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=kHD2ATjdk3g",
+     "title": "SpaceX Falcon 9 rocket launches from California on secretive mission for U.S. Space Force",
+     "publisher": "Spaceflight Now",
+     "type": "Unofficial Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uIQvVStUl_k",
+     "title": "SpaceX USSF-494",
+     "publisher": "The Space Devs",
+     "type": "Unofficial Re-stream",
+     "live": false
+    }
+   ],
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "image_credit": "SpaceX"
   },
   {
