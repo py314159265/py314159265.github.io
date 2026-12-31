@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-31T17:53:59Z",
+ "updated": "2026-12-31T23:36:42Z",
  "source": "https://thespacedevs.com/llapi",
  "launches": [
   {
    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
    "slug": "falcon-9-block-5-amazon-leo-lf-05",
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-   "net": "2027-01-07T23:49:00Z",
+   "net": "2027-01-07T23:59:00Z",
    "net_precision": "MIN",
-   "window_start": "2027-01-07T23:49:00Z",
-   "window_end": "2027-01-08T03:06:00Z",
+   "window_start": "2027-01-07T23:59:00Z",
+   "window_end": "2027-01-08T04:10:00Z",
    "status": {
-    "id": 8,
-    "name": "To Be Confirmed",
-    "abbrev": "TBC"
+    "id": 1,
+    "name": "Go for Launch",
+    "abbrev": "Go"
    },
    "provider": {
     "name": "SpaceX",
@@ -23,7 +23,7 @@
    "mission": {
     "name": "Amazon Leo (LF-05)",
     "type": "Communications",
-    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
     "orbit": "Low Earth Orbit",
     "orbit_abbrev": "LEO"
    },
@@ -33,7 +33,22 @@
     "country": "United States of America"
    },
    "webcast_live": false,
-   "webcasts": [],
+   "webcasts": [
+    {
+     "url": "https://x.com/i/broadcasts/2ReNZvEprgWVBZ",
+     "title": "LF-05 Mission",
+     "publisher": "SpaceX",
+     "type": "Official Webcast",
+     "live": false
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=OieIynvKKUs",
+     "title": "SpaceX Amazon Leo (LF-05)",
+     "publisher": "The Space Devs",
+     "type": "Unofficial Re-stream",
+     "live": false
+    }
+   ],
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "image_credit": "SpaceX"
   },
